@@ -4,10 +4,10 @@
 
 ### Opportunities for college freshmen & sophomores — every major.
 
-[![Stars](https://badgen.net/github/stars/Jose-Gael-Cruz-Lopez/underclassmen-opportunities?label=Stars&color=FFD700&labelColor=000000)](https://github.com/Jose-Gael-Cruz-Lopez/underclassmen-opportunities/stargazers)
-[![Last Updated](https://badgen.net/github/last-commit/Jose-Gael-Cruz-Lopez/underclassmen-opportunities?label=Last%20Updated&color=00C853&labelColor=000000)](https://github.com/Jose-Gael-Cruz-Lopez/underclassmen-opportunities/commits/main)
-[![Contributors](https://badgen.net/github/contributors/Jose-Gael-Cruz-Lopez/underclassmen-opportunities?label=Contributors&color=0091EA&labelColor=000000)](https://github.com/Jose-Gael-Cruz-Lopez/underclassmen-opportunities/graphs/contributors)
-[![Open Issues](https://badgen.net/github/open-issues/Jose-Gael-Cruz-Lopez/underclassmen-opportunities?label=Submissions&color=FF6D00&labelColor=000000)](https://github.com/Jose-Gael-Cruz-Lopez/underclassmen-opportunities/issues)
+[![Stars](https://badgen.net/github/stars/cjxsez/underclassmen-opportunities?label=Stars&color=FFD700&labelColor=000000)](https://github.com/cjxsez/underclassmen-opportunities/stargazers)
+[![Last Updated](https://badgen.net/github/last-commit/cjxsez/underclassmen-opportunities?label=Last%20Updated&color=00C853&labelColor=000000)](https://github.com/cjxsez/underclassmen-opportunities/commits/main)
+[![Contributors](https://badgen.net/github/contributors/cjxsez/underclassmen-opportunities?label=Contributors&color=0091EA&labelColor=000000)](https://github.com/cjxsez/underclassmen-opportunities/graphs/contributors)
+[![Open Issues](https://badgen.net/github/open-issues/cjxsez/underclassmen-opportunities?label=Submissions&color=FF6D00&labelColor=000000)](https://github.com/cjxsez/underclassmen-opportunities/issues)
 
 </div>
 
@@ -25,7 +25,7 @@ This is community-driven. If you find something, add it. Together we make the pa
 ---
 
 **To contribute** — it takes 60 seconds:
- 1. [Open an issue](https://github.com/Jose-Gael-Cruz-Lopez/underclassmen-opportunities/issues/new/choose) and paste the opportunity URL
+ 1. [Open an issue](https://github.com/cjxsez/underclassmen-opportunities/issues/new/choose) and paste the opportunity URL
  2. A maintainer approves it — details are auto-extracted from the page
  3. A maintainer adds it to the list
 
