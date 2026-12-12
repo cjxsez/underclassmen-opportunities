@@ -36,10 +36,6 @@ This is community-driven. If you find something, add it. Together we make the pa
 
 ---
 
-**Last weekly refresh: December 12, 2026 (America/New_York).** The list contains **144 distinct open applications**. This refresh added **69 verified opportunities** (UK first-year law and finance insight schemes, insurance and trading programmes, HBCU awards, restricted early-year scholarships and incoming-freshman awards) and moved **59** expired or closed listings to [ARCHIVE.md](ARCHIVE.md). Every listing was checked on its official application page; see the [December 12 weekly audit](audits/2026-12-12-weekly.md). **Previously expanded: October 14, 2026.** The latest research pass adds **28 applications across business, health, agriculture, arts, law, education, and research**, following the earlier 32 all-majors additions. Application checks were performed October 13–14; each entry’s evidence records its actual verification time. Entries target college freshmen/sophomores, or clearly identified incoming college freshman awards. Notification lists and expired sessions stay in [ARCHIVE.md](ARCHIVE.md). A working information page alone does not establish that applications are open.
-
-See the [opportunity-by-opportunity audit](audits/2026-10-13.md), [category-expansion evidence](audits/2026-10-13-category-expansion.md), [all-majors expansion evidence](audits/2026-10-14-all-majors.md), and [additional opportunities and source checks](audits/2026-10-14-additional-majors.md) for eligibility, application checks, and archive reasons. Each distinct application appears once; related awards sharing a form are grouped. Application forms behind personal logins were verified through current official intake dates and functioning application entry points, without accessing private applicant accounts. “Date Posted” records when a listing was added here, not the employer’s publication date.
-
 ## Table of Contents
 
 - [Underclassmen Internships](#underclassmen-internships)
