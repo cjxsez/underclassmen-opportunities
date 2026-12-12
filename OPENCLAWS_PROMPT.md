@@ -1,4 +1,4 @@
-You are working on the GitHub repository: https://github.com/Jose-Gael-Cruz-Lopez/underclassmen-opportunities
+You are working on the GitHub repository: https://github.com/cjxsez/underclassmen-opportunities
 
 ## PROJECT OVERVIEW
 

@@ -24,7 +24,7 @@ export default function Home() {
             </p>
             <div className="mt-2 flex flex-wrap gap-3 text-sm">
               <a
-                href="https://github.com/Jose-Gael-Cruz-Lopez/underclassmen-opportunities"
+                href="https://github.com/cjxsez/underclassmen-opportunities"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-full bg-zinc-900 px-4 py-1.5 font-medium text-zinc-50 hover:bg-zinc-800 dark:bg-zinc-50 dark:text-zinc-900 dark:hover:bg-zinc-200"
@@ -32,7 +32,7 @@ export default function Home() {
                 Star on GitHub →
               </a>
               <a
-                href="https://github.com/Jose-Gael-Cruz-Lopez/underclassmen-opportunities/issues/new/choose"
+                href="https://github.com/cjxsez/underclassmen-opportunities/issues/new/choose"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-full border border-zinc-300 px-4 py-1.5 font-medium text-zinc-700 hover:bg-zinc-100 dark:border-zinc-700 dark:text-zinc-300 dark:hover:bg-zinc-900"
