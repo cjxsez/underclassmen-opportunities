@@ -1,0 +1,1827 @@
+{
+ "assembled_on": "2026-12-12",
+ "timezone": "America/New_York",
+ "application_submission_performed": false,
+ "environment_limits": "Provider sites unreachable from this session (network allowlist); WebSearch shared budget exhausted. Only date-based archiving and official-source deadline evidence were applied; no unverified rows were published.",
+ "active_application_count": 87,
+ "category_counts": {
+  "INTERNSHIPS": 9,
+  "PROGRAMS": 25,
+  "AMBASSADORS": 1,
+  "RESEARCH": 6,
+  "SCHOLARSHIPS": 17,
+  "HBCU": 0,
+  "WOMEN": 8,
+  "RISING_FRESHMEN": 14,
+  "STATE": 7
+ },
+ "added": [],
+ "archived": [
+  {
+   "organization": "NVIDIA",
+   "program": "Ignite — Software Engineering, Summer 2027 (First-/Second-Year; Classes 2030/2029; U.S. Four-Year University; CS/CE/EE/Math; Basic Programming Coursework; Paid, 12 Weeks) — Deadline: October 18, 2026",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/NVIDIA-2027-Ignite-Internships--Software-Engineering_JR2026958",
+   "section": "INTERNSHIPS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 18, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "NVIDIA",
+   "program": "Ignite — Hardware Engineering, Summer 2027 (First-/Second-Year; Classes 2030/2029; U.S. Four-Year University; EE/CE/CS/Math; Basic Hardware/Programming Coursework; Paid, 12 Weeks) — Deadline: October ",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Ignite-Internships--Hardware-Engineering_JR2027047",
+   "section": "INTERNSHIPS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 18, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Girls Who Invest",
+   "program": "GWI Scholars Program (2027) — Deadline: October 15, 2026 (11:59 PM Local Time)",
+   "url": "https://apply.girlswhoinvest.org/register/?id=c237d6ee-c63f-42e8-bdc0-96191a986b11",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 15, 2026 (11:59 PM Local Time)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "JPMorganChase",
+   "program": "Investment Banking & Markets Insights Program (December 2026) — Deadline: October 15, 2026 (12:00 PM ET)",
+   "url": "https://jpmc.recsolu.com/app/collect/event/PmuqzKf0GsBN1KG_vpKrBA",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 15, 2026 (12:00 PM ET)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Stifel",
+   "program": "Emerging Leaders Webinar (October 2026) — Deadline: October 14, 2026 (11:59 PM EST, as published)",
+   "url": "https://stifel.zoom.us/webinar/register/WN_oQfCtXbuRFyk6q6OMmBCEQ",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 14, 2026 (11:59 PM EST, as published)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Blackstone",
+   "program": "EMEA Future Leaders Spring Insight Programme (2027) — Deadline: Oct 16, 2026",
+   "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-EMEA-Future-Leaders-Spring-Insight-Programme_45529",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Oct 16, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "University of Minnesota Twin Cities — Pre-Health Student Resource Center",
+   "program": "Health Profession Pathways — Spring 2027 First-Year Cohort — Deadline: October 21, 2026 (time and time zone not published)",
+   "url": "https://umn.qualtrics.com/jfe/form/SV_5o8Kt7VGpCPQ4TQ",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 21, 2026 (time and time zone not published)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "KeyBanc Capital Markets",
+   "program": "Investment Banking Sophomore Series (2027) — Deadline: October 30, 2026",
+   "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=5a2KjEEc3kGOoxie4rSBs4AXk6c5n19OhIGoCOjEsZ9URTI1QUw2SjNZWElBVEhXUDFBSTUxTUJOWiQlQCN0PWcu&route=shorturl",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 30, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Johns Hopkins University — Life Design Lab",
+   "program": "BioTech Engineering Internship Academy (Spring 2027) — Deadline: Oct 30, 2026",
+   "url": "https://jh.qualtrics.com/jfe/form/SV_ey6RVne03xbh3Zc",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Oct 30, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Jane Street",
+   "program": "FOCUS — London (2027) — Deadline: November 8, 2026 (11:59 PM GMT)",
+   "url": "https://www.janestreet.com/apply-focus-ldn/",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 8, 2026 (11:59 PM GMT)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Jane Street",
+   "program": "FOCUS — New York (2027) — Deadline: November 15, 2026 (11:59 PM EST)",
+   "url": "https://www.janestreet.com/apply-focus-nyc/",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 15, 2026 (11:59 PM EST)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Point72",
+   "program": "Academy Spring Insight Programme — UK (2027) — Deadline: Nov 15, 2026, 11:59pm UTC",
+   "url": "https://job-boards.greenhouse.io/point72/jobs/8845395002?gh_jid=8845395002",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Nov 15, 2026, 11:59pm UTC",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Susquehanna",
+   "program": "Discovery — Trading System Engineer (2027) — Deadline: November 16, 2026",
+   "url": "https://careers.sig.com/jobs/11491?lang=en-us",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 16, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Susquehanna",
+   "program": "Discovery — Quantitative Trading & Strategy Development (2027) — Deadline: November 16, 2026",
+   "url": "https://careers.sig.com/jobs/11148?lang=en-us",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 16, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Susquehanna",
+   "program": "Discovery — Equity + Macro Research (2027) — Deadline: November 16, 2026",
+   "url": "https://careers.sig.com/jobs/11150?lang=en-us",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 16, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Lincoln International",
+   "program": "Women in Finance Workshop (2026) — Deadline: Oct 30, 2026",
+   "url": "https://www.lincolninternational.com/greenhouse/?gh_jid=8169633",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Oct 30, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Bain Capital",
+   "program": "Investors of Tomorrow — Boston (November 2026) — Deadline: October 25, 2026 (11:59 PM EST, as published)",
+   "url": "https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/Bain-Capital-Investors-of-Tomorrow---November-December-2026_REQ_108406",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 25, 2026 (11:59 PM EST, as published)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Lincoln International",
+   "program": "Sophomore Job Shadow Program (2026) — Deadline: Oct 30, 2026",
+   "url": "https://www.lincolninternational.com/greenhouse/?gh_jid=8170413",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Oct 30, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Baird",
+   "program": "Women in Equity Research Event (2026) — Deadline: Oct 15, 2026",
+   "url": "https://flows.beamery.com/httpwwwrwbairdcom/baird-women-in-equity-research-event-(virtual)",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Oct 15, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Houlihan Lokey",
+   "program": "Investment Banking Insight Day — Corporate Finance (2026) — Deadline: Oct 19, 2026",
+   "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/XMLNAME-2026-Houlihan-Lokey-Investment-Banking-Insight-Day_R3628",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Oct 19, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Insight Partners",
+   "program": "Inclusion by Insight Virtual Summit (2027) — Deadline: November 6, 2026 (5:00 PM ET)",
+   "url": "https://jobs.ashbyhq.com/insight-partners/0addd648-adab-4dfd-9d77-152f1cc2b533",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 6, 2026 (5:00 PM ET)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Weiss Asset Management",
+   "program": "Underclassmen Fellowship — January 2027 — Deadline: October 16, 2026 at 5:00 PM EDT",
+   "url": "https://job-boards.greenhouse.io/weissassetmanagement/jobs/8831639002",
+   "section": "PROGRAMS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 16, 2026 at 5:00 PM EDT",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Dartmouth College / Thayer School of Engineering",
+   "program": "Early Research Access in the Sciences (ERAS) / First Year Research in Engineering Experience (FYREE), Winter–Spring 2027 — Deadline: Faculty interviews: October 26, 2026; student preference form: Octo",
+   "url": "https://dartmouth.co1.qualtrics.com/jfe/form/SV_7ady3pMc5zVZk2O",
+   "section": "RESEARCH",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Faculty interviews: October 26, 2026; student preference form: October 29, 2026 (times not published)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "University of North Carolina Wilmington",
+   "program": "First-Year Research Experience (FYRE), Spring 2027 — Deadline: October 29, 2026 at 5:00 PM (time zone not published)",
+   "url": "https://uncw.infoready4.com/#freeformCompetitionDetail/2035438",
+   "section": "RESEARCH",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 29, 2026 at 5:00 PM (time zone not published)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Penn State / NASA Pennsylvania Space Grant Consortium",
+   "program": "Undergraduate Research Internship Program (URIP), 2027 — Deadline: November 1, 2026 (time zone not published)",
+   "url": "https://spacegrant.net/apps/pas2",
+   "section": "RESEARCH",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 1, 2026 (time zone not published)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "University of Florida — Center for Undergraduate Research",
+   "program": "Emerging Scholars Program (2027) — Deadline: November 1, 2026, 11:59pm (timezone not stated)",
+   "url": "https://forms.gle/uiDgGkbKf6DRD5Hu5",
+   "section": "RESEARCH",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 1, 2026, 11:59pm (timezone not stated)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Barry Goldwater Scholarship & Excellence in Education Foundation",
+   "program": "Goldwater Summer Research Internship (2027) — Deadline: Nov 2, 2026",
+   "url": "https://www.goldwaterinternship.gov/intern-application",
+   "section": "RESEARCH",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Nov 2, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Stanford University — Public Humanities",
+   "program": "Humanities Research Intensive (Spring Break 2027) — Deadline: Nov 2, 2026, 11:59pm",
+   "url": "https://stanforduniversity.qualtrics.com/jfe/form/SV_8dMX0nvf5yBVy8C",
+   "section": "RESEARCH",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Nov 2, 2026, 11:59pm",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "University of Galway / Lorcan Shannon",
+   "program": "Lorcan Shannon Scholarship — First-Year Law / Arts with Law, 2026–2027",
+   "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hrHjE0bEq0qcbZq5u3aBbHnoa-cHn-ZPk_HiE2mz5exUQjFLVE5HQlFaT1FNWUlLS0RSUDRJQ1RTRC4u",
+   "section": "SCHOLARSHIPS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 23, 2026 (time/timezone not published)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "University of Galway / DLA Piper",
+   "program": "Terence O’Malley DLA Piper Scholarship — First-Year Law, 2026–2027",
+   "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hrHjE0bEq0qcbZq5u3aBbO5WhyBmb31LtpGnUGM4lQ5UMjM2WEtPTjRTRUFVOE03SkVJTzYyNU1MUS4u",
+   "section": "SCHOLARSHIPS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 23, 2026 (time/timezone not published)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "RMIT University",
+   "program": "BAE First Nations Engineering & Sarah’s Dream Aviation — Restricted Early-Year Awards, 2027",
+   "url": "https://courseworkscholarshipsoffice.formstack.com/forms/access_equity_2027",
+   "section": "SCHOLARSHIPS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 20, 2026 at 2:00 PM (provider timezone not stated)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Stanford University",
+   "program": "Chappell Lougee Scholarship, Summer 2027",
+   "url": "https://vpuesubmit.stanford.edu/app/Grants/login.asp",
+   "section": "SCHOLARSHIPS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: December 1, 2026 at 11:59 PM PST; faculty mentor letter December 8, 2026 at 11:59 PM PST",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "American Institute of Steel Construction (AISC)",
+   "program": "David B. Ratterman Fast Start Scholarships (2027–2028)",
+   "url": "https://app.ui3.smarterselect.com/programs/111888-Aisc?from=v1",
+   "section": "SCHOLARSHIPS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: December 1, 2026 at 11:59 PM CST (as stated in the application)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "NRF Foundation",
+   "program": "Rising Retail Stars Scholarship / 2027 NRF NXT",
+   "url": "https://apply.mykaleidoscope.com/program/RisingStars2627",
+   "section": "SCHOLARSHIPS",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 30, 2026 (time zone not published on official information page)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "North Carolina Central University",
+   "program": "Cheatham-White Scholarship (Incoming Fall 2027 Freshmen) — Deadline: Nomination: November 1, 2026 at 11:59:59 PM (time zone not stated in nomination portal); full scholarship materials: November 15, 2",
+   "url": "https://www.nccu.edu/usp/cheatham-white-scholarship-program/apply",
+   "section": "HBCU",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: Nomination: November 1, 2026 at 11:59:59 PM (time zone not stated in nomination portal); full scholarship materials: November 15, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "North Carolina A&T State University",
+   "program": "Honors Distinguished Scholars Program (Incoming Fall 2027 Freshmen) — Cheatham-White, Dowdy & February One — Deadline: November 15, 2026 (scholarship priority deadline; applications afterward consider",
+   "url": "https://apply.ncat.edu/apply/?sr=e21c3635-82c2-4e18-93bd-8ec0515e8473",
+   "section": "HBCU",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 15, 2026 (scholarship priority deadline; applications afterward considered for Honors College only; time not published)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Hudson River Trading",
+   "program": "WiTTI — Women in Trading & Technology, Winter 2027 (Second-Year Focus; Graduation Fall 2028–Summer 2030; Technical/Quantitative Major; Programming Experience; Women+/Nonbinary Focus, All Identities We",
+   "url": "https://job-boards.greenhouse.io/embed/job_app?for=wehrtyou&token=8188637",
+   "section": "WOMEN",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 16, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "University of Michigan Women in Science & Engineering (WISE)",
+   "program": "Sophomore Career Prep Bootcamp, January 2027 — Deadline: October 30, 2026 (time zone not published; rolling review)",
+   "url": "https://forms.fillout.com/t/xcmk6hCHttus",
+   "section": "WOMEN",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 30, 2026 (time zone not published; rolling review)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Swinburne University of Technology",
+   "program": "Claire Sorati & Pridmore Scholarships for First-Year Women in STEM (2027) — Deadline: October 31, 2026 (time zone not published)",
+   "url": "https://www.swinburne.edu.au/form/web-scholarships/",
+   "section": "WOMEN",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 31, 2026 (time zone not published)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Citadel Securities",
+   "program": "Ignite Women’s Trading Program (Winter 2027) — Deadline: October 16, 2026 (time zone not stated on application page)",
+   "url": "https://www.citadelsecurities.com/careers/programs-and-events/ignite-womens-trading-program/apply-ignite/",
+   "section": "WOMEN",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: October 16, 2026 (time zone not stated on application page)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Jack Kent Cooke Foundation",
+   "program": "College Scholarship Program — Entering Fall 2027",
+   "url": "https://apply.commonapp.org/login",
+   "section": "RISING_FRESHMEN",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 11, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Elks National Foundation",
+   "program": "Most Valuable Student Scholarship — 2027 Incoming College Cohort",
+   "url": "https://elks.applyists.net/ElksMVS",
+   "section": "RISING_FRESHMEN",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 12, 2026, 11:59 PM Pacific Time",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "FMG Insurance",
+   "program": "FMG Agriculture Scholarship — Incoming First University Year, 2027",
+   "url": "https://www.fmg.co.nz/about-fmg/supporting-rural-nz/fmg-agriculture-scholarships/scholarship-form",
+   "section": "RISING_FRESHMEN",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: November 20, 2026 at 5:00 PM (provider timezone not stated)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "The College of Wooster",
+   "program": "Music Scholarships — Incoming First-Year Performance/Composition Tracks, Fall 2027",
+   "url": "https://connect.wooster.edu/register/?id=4371ab01-f453-45c9-931b-45ba6acd16e7",
+   "section": "RISING_FRESHMEN",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: December 1, 2026 at midnight EST; Early Decision applicants November 1, 2026 earlier deadline",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Montana State University Honors College",
+   "program": "Presidential Scholarship — Incoming First-Year Students, Fall 2027",
+   "url": "https://montana.academicworks.com/opportunities/30968",
+   "section": "RISING_FRESHMEN",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: December 1, 2026 (midnight MST, as published; submit before midnight, including recommendations)",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Hagan Scholarship Foundation",
+   "program": "Hagan Scholarship — Incoming College Freshmen, 2027–2028",
+   "url": "https://fs28.formsite.com/DanHagan/zamqld4dle/signup",
+   "section": "RISING_FRESHMEN",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "final deadline in row: December 1, 2026",
+   "checked_at": "2026-12-12"
+  },
+  {
+   "organization": "Tennessee",
+   "program": "Tennessee Higher Education Commission / TSAC — Tennessee Promise — Incoming Fall 2027 College Freshmen (HS Class of 2027)",
+   "url": "https://www.tn.gov/thecstudentportal",
+   "section": "STATE",
+   "reason_code": "DEADLINE_PASSED",
+   "evidence": "Official THEC sources (via WebSearch): https://www.tn.gov/thec/news/2026/10/26/tn-promise-deadline.html ('One Week Left ... to Apply for TN Promise') and the THEC/collegefortn one-pager give the Class of 2027 TN Promise application final deadline as November 2, 2026. No extension for the Class of 2027 found (the extensions in results are from 2024). The row's own deadline_text is November 2, 2026, before 2026-12-12. Only the April 1, 2027 FAFSA step remains, and it is not an application. tn.gov page fetch not attempted (network blocked).",
+   "checked_at": "2026-12-12"
+  }
+ ],
+ "updated": [],
+ "proposed_updates": [
+  {
+   "id": "PROGRAMS-19",
+   "organization": "Optiver",
+   "proposed": {
+    "deadline": "February 1, 2027 (23:59 CET; EU students only — UK/Ireland deadline December 6, 2026 has passed)",
+    "url": "",
+    "status": "",
+    "notes": "Remove the UK/Ireland deadline. Only EU applicants are still eligible. Greenhouse mirror: https://www.optiver.com/join-us/jobs/8745619002"
+   },
+   "evidence": "WebSearch of official Optiver pages (optiver.com/join-us/jobs/8745619002 and the listed URL): UK/Republic of Ireland deadline was December 6, 2026 at 23:59 CET (passed). EU deadline is February 1, 2027 at 23:59 CET (applying by Dec 31 puts the online assessment in January, Jan 1 to Feb 1 puts it in February). EU programme date is May 10, 2027. Direct fetch of www.optiver.com was blocked (DNS). https://www.optiver.com/join-us/jobs/trading/amsterdam/futurefocus-quants-2027/",
+   "applied": false
+  }
+ ],
+ "verified_still_open": [
+  {
+   "id": "PROGRAMS-22",
+   "organization": "MLT (Management Leadership for Tomorrow)",
+   "evidence": "WebSearch shows the official mlt.org/career-prep/apply-to-career-prep page listing 'January 15, 2027 – Final' and saying the application is currently open. Tufts Career Services also gives the final deadline as January 15, 2027 for all tracks. Track priority deadlines (Aug 1 / Sep 1 / Oct 1 / Nov 1, 2026) have passed. Direct fetch was not attempted (network blocked). https://mlt.smapply.org/prog/careerprep2029_application/",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-24",
+   "organization": "Jane Street",
+   "evidence": "WebSearch: Jane Street's official apply-bridge-ldn page is indexed and asks applicants to confirm they are available April 1–3, 2027 (2027 cycle). The deadline of January 3, 2027 comes from EP Advisory (third party) and matches Jane Street's official London FTTP/INSIGHT emails (Sunday, January 3, 2027, 11:59pm GMT). The Bridge page snippet showed no closing date of its own. Direct fetch was blocked. https://www.janestreet.com/apply-bridge-ldn/",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-25",
+   "organization": "Jane Street",
+   "evidence": "WebSearch: official janestreet.com/fttp-ldn-email says 'Deadline to apply: Sunday, 3rd January 2027 at 11:59pm GMT', with responses by January 15, 2027. Jane Street programs page shows FTTP accepting applications. https://www.janestreet.com/fttp-ldn-email",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-26",
+   "organization": "Jane Street",
+   "evidence": "WebSearch: official janestreet.com/fttp-nyc-email says 'Deadline to apply: Sunday, January 31st, 2027 at 11:59pm ET'; programme March 21–25, 2027. Harvard FAS career services event also lists the deadline as Jan 31, 2027. https://www.janestreet.com/fttp-nyc-email",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-27",
+   "organization": "Citadel / Citadel Securities",
+   "evidence": "WebSearch of the official citadelsecurities.com Discover apply page: application closes March 5, 2027, in-person NYC event early April 2027, applicants notified by March 12, 2027. https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/apply/",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-28",
+   "organization": "Citadel / Citadel Securities",
+   "evidence": "WebSearch of the official citadel.com and citadelsecurities.com EMEA apply pages: in-person London, end of March 2027, application deadline January 29, 2027, notified by February 5, 2027. Eligibility: undergraduates residing in Europe with graduation Dec 2028–Jun 2030. https://www.citadel.com/careers/programs-and-events/discover-citadel/emea-apply/",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-29",
+   "organization": "Citadel Securities",
+   "evidence": "WebSearch of the official citadelsecurities.com and citadel.com Hong Kong pages: in-person, end of March 2027, application deadline February 14, 2027, notified by February 26, 2027. Eligibility on the HK page: undergraduates at universities in Hong Kong/mainland China graduating Dec 2028–Jun 2030. https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/hong-kong/",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-35",
+   "organization": "Baker McKenzie",
+   "evidence": "WebSearch: Baker McKenzie official graduate site (uk-graduates.bakermckenzie.com) key dates list 'First Year Insight Scheme: 1st February 2027'. AllAboutLaw and Uptree also say it opened 5 Oct 2026 and closes 1 Feb 2027, with the scheme starting 5 May 2027. The careers.bakermckenzie.com job page was not fetched (network). https://careers.bakermckenzie.com/en_US/opportunities/JobDetail/First-Year-Scheme-2027/3777",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-36",
+   "organization": "Latham & Watkins",
+   "evidence": "WebSearch: TargetJobs listing '2027 - First-Year Spring Scheme - London' says it opened 1 Sep 2026, deadline 31 January 2027, scheme 30 March – 1 April 2027. Intervyo and BrightNetwork agree. Higherin warns it may close early. The iCIMS page was not fetched (network). https://uk-earlyassociatecareers-lw.icims.com/jobs/10938/2027---first-year-spring-scheme----london/job",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-38",
+   "organization": "Icahn School of Medicine at Mount Sinai",
+   "evidence": "WebSearch of official icahn.mssm.edu FlexMed pages: 'The deadline to apply for FlexMed is Thursday, January 14 2027, at 11:59 pm EST'. The cycle opened October 1, 2026, and incomplete applications are not reviewed. https://icahn.mssm.edu/education/admissions/application/flexmed",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-42",
+   "organization": "Gibson Dunn",
+   "evidence": "Gibson Dunn London graduate recruitment page (gibsondunn.com/careers/law-students/london-graduate-recruitment/) and listings (allaboutlaw in-person/virtual First Year Insight Day; targetjobs First Year Insight Day 2027) give applications open 1 Sep 2026, close 12 Feb 2027; in-person 18 Mar 2027, virtual 25 Mar 2027. Deadline is consistent with the row. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-43",
+   "organization": "Slaughter and May",
+   "evidence": "Official page slaughterandmay.com/careers/early-careers/work-experience-opportunities/spring-forward-programme/: 2027 applications open 5 Oct 2026, close Wed 6 Jan 2027; programme runs 5–9 Apr 2027 in London. Some aggregators (allaboutlaw) show 7 Jan, which looks like a midnight/display difference. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-44",
+   "organization": "Slaughter and May",
+   "evidence": "Official page slaughterandmay.com/careers/early-careers/work-experience-opportunities/spring-open-days/: 2027 open days applications open 5 Oct 2026, close Wed 6 Jan 2027; days 23 Mar, 1 Apr, 7 Apr 2027; first-year undergrads (or second year of a four-year degree). WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "PROGRAMS-45",
+   "organization": "Eversheds Sutherland",
+   "evidence": "Eversheds Sutherland UK careers page (eversheds-sutherland.com/en/united-kingdom/careers/careers-page/students-and-recent-graduates/student-and-graduate-applications) indexed as listing the 2027 First Year Law / Second Year Non-Law Virtual Open Day as open with a deadline of 2 Mar 2027 at 11:59pm. thecorporatelawacademy.com deadlines thread agrees. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "RESEARCH-9",
+   "organization": "University of Hong Kong",
+   "evidence": "HKU Horizons Laidlaw page (tl.hku.hk/horizons/laidlaw/) is indexed with the 2026–27 intake: application opened 8 Oct 2026, deadline 22 Jan 2027 at 23:59; info session 30 Oct and poster session 4 Nov 2026. The Qualtrics form itself could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "RESEARCH-11",
+   "organization": "Durham University",
+   "evidence": "Official Durham pages (dur.ac.uk/colleges-and-student-experience/enrichment-activities/laidlaw-programme/ and /how-to-apply/) say 2027 applications opened 1 Oct 2026 and close 23:59 on 30 Jan 2027 with no extensions. Interviews and assessments run 8–10 Feb 2027. The MS Forms link could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "SCHOLARSHIPS-8",
+   "organization": "Durango Boots / Dude Ranch Foundation",
+   "evidence": "A Durango Boots official blog post (durangoboots.com/blogs/news/presley-cooper-awarded-the-2026-national-day-of-the-cowgirl-scholarship) says the next cycle's applications open Sept 15, 2026 and close Dec 31, 2026. It is a $30,000 award for first-year undergraduate women (US/Canada). nationaldayofthecowgirl.com could not be fetched. The deadline is 19 days away, so the status stays OPEN; it becomes CLOSING SOON after Dec 17. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "SCHOLARSHIPS-9",
+   "organization": "Herbert Smith Freehills Kramer / Rare Recruitment",
+   "evidence": "LawCareers.net shows 'Roger Leyland Scholarship: 1 October 2026 – 1 February 2027'. The 93percent.club, Bright Network and Gradcracker 2027 listings say applications close 1 Feb 2027 at 23:59 GMT (£6,000 over three years per Gradcracker). The HSF Kramer first-year page careers.hsfkramer.com/global/en/uk/early-careers/first-year is indexed. The apply.candidats.io link could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "SCHOLARSHIPS-11",
+   "organization": "Colorado State University — College of Agricultural Sciences",
+   "evidence": "Official page thehub.colostate.edu/financial-aid/csusa/: the CSUSA is available in RAMweb from Oct 1, with a deadline of Feb 1 at 11 p.m. MST for first-year students (Mar 1 for sophomores and up). An AcademicWorks listing shows Feb 1, 2027. The named Davidson/Rotary-Morrison tracks were not individually re-confirmed. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "SCHOLARSHIPS-14",
+   "organization": "Bowling Green State University",
+   "evidence": "Official page bgsu.edu/financial-aid/apply gives the priority deadline for the FAFSA and BGSU general scholarship application as Feb 18, 2027 (incoming) and Feb 26, 2027 (current undergraduates). BGSU AcademicWorks listings show 02/26/2027. Both match the row. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "SCHOLARSHIPS-23",
+   "organization": "Blumenthal Arts / Gordon Hay Scholarship Fund",
+   "evidence": "Official Blumenthal Arts page (blumenthalarts.org/education/student-programs/scholarships/gordon-hay-scholarship) and the 2027 Procedures Guidelines PDF give a 2027 application deadline of Mar 19, 2027, finalists notified Apr 5, and portfolio presentations Apr 12. The Google Form could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "WOMEN-5",
+   "organization": "University of Maryland, Baltimore County — Center for Women in Technology",
+   "evidence": "UMBC AcademicWorks listing 'CWIT and Cyber Scholar Programs - New First Year Students' (umbc.academicworks.com/opportunities/9054) shows a deadline of 01/15/2027 and an award of $5,000–$22,000. The UMBC Cyber Scholars admissions page agrees (Jan 15 first-year priority). One cybersecurity.umbc.edu page says Jan 1 (conflict noted). WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  },
+  {
+   "id": "STATE-1",
+   "organization": "Tennessee",
+   "evidence": "Official tennessee.edu UT Promise pages (via WebSearch snippets: https://tennessee.edu/ut-promise/apply-high-school-seniors/ , https://tennessee.edu/academics/affordability/ut-promise-scholarship/how-to-apply/) state the UT Promise application window for HS seniors runs September 1 through December 15, 2026; FAFSA due April 1, 2027. The applyutpromise.tennessee.edu portal is indexed, but its live state was not fetched (network blocked). The deadline is 3 days out, so CLOSING SOON stays. Caveat: one UT page lists a December 1, 2026 admissions priority date; the UT Promise application deadline is still December 15.",
+   "checked_at": "2026-12-12T12:00:00-05:00"
+  }
+ ],
+ "unverifiable": [
+  {
+   "id": "INTERNSHIPS-3",
+   "organization": "Gateway Engineers",
+   "url": "https://gatewayengineers.clearcompany.com/careers/jobs/ac9638ca-0d43-721a-f46f-3d100b943feb/apply?source=CJB-0",
+   "attempts": "WebFetch failed with DNS ENOTFOUND (host not in this session's allowed network) for gatewayengineers.clearcompany.com, jobs.baesystems.com, careers.sap.com, api.smartrecruiters.com, recruiting.paylocity.com and www.optiver.com; I stopped fetching after that, as the error instructed. No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. Could not reach the ClearCompany posting: https://gatewayengineers.clearcompany.com/careers/jobs/ac9638ca-0d43-721a-f46f-3d100b943feb/apply?source=CJB-0",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "INTERNSHIPS-4",
+   "organization": "BAE Systems",
+   "url": "https://jobs.baesystems.com/global/en/job/128225BR/Systems-Engineering-Intern-II-Summer-2027-NH-Onsite",
+   "attempts": "WebFetch failed with DNS ENOTFOUND (host not in this session's allowed network) for gatewayengineers.clearcompany.com, jobs.baesystems.com, careers.sap.com, api.smartrecruiters.com, recruiting.paylocity.com and www.optiver.com; I stopped fetching after that, as the error instructed. No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. Could not reach the BAE posting 128225BR: https://jobs.baesystems.com/global/en/job/128225BR/Systems-Engineering-Intern-II-Summer-2027-NH-Onsite",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "INTERNSHIPS-5",
+   "organization": "SAP",
+   "url": "https://careers.sap.com/job/Newtown-Square-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Technical-Focus-SpringSummer-2027Newtown-Square-PA-19073/1430469433/",
+   "attempts": "WebFetch failed with DNS ENOTFOUND (host not in this session's allowed network) for gatewayengineers.clearcompany.com, jobs.baesystems.com, careers.sap.com, api.smartrecruiters.com, recruiting.paylocity.com and www.optiver.com; I stopped fetching after that, as the error instructed. No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. Could not reach careers.sap.com job 1430469433: https://careers.sap.com/job/Newtown-Square-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Technical-Focus-SpringSummer-2027Newtown-Square-PA-19073/1430469433/",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "INTERNSHIPS-6",
+   "organization": "SAP",
+   "url": "https://careers.sap.com/job/Newtown-Square-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Business-Focus-SpringSummer-2027Newtown-Square-PA-19073/1430487633/",
+   "attempts": "WebFetch failed with DNS ENOTFOUND (host not in this session's allowed network) for gatewayengineers.clearcompany.com, jobs.baesystems.com, careers.sap.com, api.smartrecruiters.com, recruiting.paylocity.com and www.optiver.com; I stopped fetching after that, as the error instructed. No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. Could not reach careers.sap.com job 1430487633: https://careers.sap.com/job/Newtown-Square-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Business-Focus-SpringSummer-2027Newtown-Square-PA-19073/1430487633/",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "INTERNSHIPS-7",
+   "organization": "Wellmark Blue Cross and Blue Shield",
+   "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000149687338-human-resources-internship-insure-your-future-",
+   "attempts": "WebFetch failed with DNS ENOTFOUND (host not in this session's allowed network) for gatewayengineers.clearcompany.com, jobs.baesystems.com, careers.sap.com, api.smartrecruiters.com, recruiting.paylocity.com and www.optiver.com; I stopped fetching after that, as the error instructed. No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. SmartRecruiters public API (api.smartrecruiters.com/v1/companies/WellmarkInc/postings/<id>) unreachable. Posting: https://jobs.smartrecruiters.com/WellmarkInc/744000149687338-human-resources-internship-insure-your-future-",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "INTERNSHIPS-8",
+   "organization": "Wellmark Blue Cross and Blue Shield",
+   "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000148917958-operations-business-support-internship-insure-your-future-",
+   "attempts": "WebFetch failed with DNS ENOTFOUND (host not in this session's allowed network) for gatewayengineers.clearcompany.com, jobs.baesystems.com, careers.sap.com, api.smartrecruiters.com, recruiting.paylocity.com and www.optiver.com; I stopped fetching after that, as the error instructed. No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. SmartRecruiters public API (api.smartrecruiters.com/v1/companies/WellmarkInc/postings/<id>) unreachable. Posting: https://jobs.smartrecruiters.com/WellmarkInc/744000148917958-operations-business-support-internship-insure-your-future-",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "INTERNSHIPS-9",
+   "organization": "Wellmark Blue Cross and Blue Shield",
+   "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000148918088-operations-internship-insure-your-future-",
+   "attempts": "WebFetch failed with DNS ENOTFOUND (host not in this session's allowed network) for gatewayengineers.clearcompany.com, jobs.baesystems.com, careers.sap.com, api.smartrecruiters.com, recruiting.paylocity.com and www.optiver.com; I stopped fetching after that, as the error instructed. No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. SmartRecruiters public API (api.smartrecruiters.com/v1/companies/WellmarkInc/postings/<id>) unreachable. Posting: https://jobs.smartrecruiters.com/WellmarkInc/744000148918088-operations-internship-insure-your-future-",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "INTERNSHIPS-10",
+   "organization": "Wellmark Blue Cross and Blue Shield",
+   "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000148916469-health-services-operations-systems-internship-health-care-innovation-insure-your-future-",
+   "attempts": "WebFetch failed with DNS ENOTFOUND (host not in this session's allowed network) for gatewayengineers.clearcompany.com, jobs.baesystems.com, careers.sap.com, api.smartrecruiters.com, recruiting.paylocity.com and www.optiver.com; I stopped fetching after that, as the error instructed. No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. SmartRecruiters public API (api.smartrecruiters.com/v1/companies/WellmarkInc/postings/<id>) unreachable. Posting: https://jobs.smartrecruiters.com/WellmarkInc/744000148916469-health-services-operations-systems-internship-health-care-innovation-insure-your-future-",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "INTERNSHIPS-11",
+   "organization": "Delta Dental of Iowa",
+   "url": "https://recruiting.paylocity.com/recruiting/jobs/Apply/4491829/Delta-Dental-of-Iowa/Data-Analysis-Intern---Summer-2027-Insure-Your-Future",
+   "attempts": "WebFetch failed with DNS ENOTFOUND (host not in this session's allowed network) for gatewayengineers.clearcompany.com, jobs.baesystems.com, careers.sap.com, api.smartrecruiters.com, recruiting.paylocity.com and www.optiver.com; I stopped fetching after that, as the error instructed. No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. Paylocity posting 4491829 unreachable: https://recruiting.paylocity.com/recruiting/jobs/Apply/4491829/Delta-Dental-of-Iowa/Data-Analysis-Intern---Summer-2027-Insure-Your-Future",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "PROGRAMS-20",
+   "organization": "Golden Apple Foundation",
+   "url": "https://goldenapple-38434.app451.sites.451.io/",
+   "attempts": "Could not fetch the listed URL (goldenapple-38434.app451.sites.451.io, a non-standard host). In WebSearch, the official goldenapple.org Michigan and Illinois Scholars pages say 'the Scholars Program ... application is currently closed' (the snippet may be stale). Only third-party aggregators (scholarships.com) show a March 1, 2027 final deadline (Michigan; HS seniors and college freshmen/sophomores). The December 1, 2026 priority deadline has passed. I could not confirm on an official source that a 2026–27 application is live. Recommend a manual check of https://www.goldenapple.org/scholars-michigan and the listed URL; if the official page still says closed, ARCHIVE (FORM_CLOSED).",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "PROGRAMS-30",
+   "organization": "Susquehanna",
+   "url": "https://careers.sig.com/jobs/11191?lang=en-us",
+   "attempts": "careers.sig.com was not fetched (network blocked). WebSearch found only older careers-sig.icims.com Discovery postings (prior cycle; Growth Equity/Operations aimed at Dec 2027–May 2028 grads), not the listed careers.sig.com job IDs. Could not confirm the 2027 posting is live or check its class-year gate. https://careers.sig.com/jobs/11191?lang=en-us",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "PROGRAMS-31",
+   "organization": "Susquehanna",
+   "url": "https://careers.sig.com/jobs/11264?lang=en-us",
+   "attempts": "careers.sig.com was not fetched (network blocked). WebSearch found only older careers-sig.icims.com Discovery postings (prior cycle; Growth Equity/Operations aimed at Dec 2027–May 2028 grads), not the listed careers.sig.com job IDs. Could not confirm the 2027 posting is live or check its class-year gate. https://careers.sig.com/jobs/11264?lang=en-us",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "PROGRAMS-32",
+   "organization": "Susquehanna",
+   "url": "https://careers.sig.com/jobs/11259?lang=en-us",
+   "attempts": "careers.sig.com was not fetched (network blocked). WebSearch found only older careers-sig.icims.com Discovery postings (prior cycle; Growth Equity/Operations aimed at Dec 2027–May 2028 grads), not the listed careers.sig.com job IDs. Could not confirm the 2027 posting is live or check its class-year gate. https://careers.sig.com/jobs/11259?lang=en-us",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "PROGRAMS-33",
+   "organization": "Five Rings",
+   "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008",
+   "attempts": "Greenhouse API not fetched (session network blocks provider hosts). WebSearch: third-party mirrors (AnitaB jobs, eFinancialCareers, tradermath) show 'LINK 2027: Software Development Intensive Program' for current sophomores, with sessions Jan 4–8, Jan 11–15 and Aug 9–13, 2027 and a $2,000 stipend. None confirm that Greenhouse job 5394515008 is still open. The Jan 4–8 session is close, so recheck soon. https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "PROGRAMS-34",
+   "organization": "Plante Moran",
+   "url": "https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Expo---Summer-Student-Leadership-Program_JR-03225-1/apply",
+   "attempts": "Workday CXS API (plantemoran.wd1.myworkdayjobs.com/wday/cxs/plantemoran/pmexternalcareers/job/...) not fetched (session network blocks provider hosts). No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Expo---Summer-Student-Leadership-Program_JR-03225-1/apply",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "PROGRAMS-37",
+   "organization": "Novogradac & Company",
+   "url": "https://novoco.wd108.myworkdayjobs.com/en-US/Novogradac/job/Atlanta-Alpharetta-GA/XMLNAME-2027-Summer-Leadership-Program-_JR100566",
+   "attempts": "Workday CXS API (novoco.wd108.myworkdayjobs.com/wday/cxs/novoco/Novogradac/job/...) not fetched (session network blocks provider hosts). No published deadline, so the row needs positive live confirmation, and WebSearch cannot show ATS/form state. https://novoco.wd108.myworkdayjobs.com/en-US/Novogradac/job/Atlanta-Alpharetta-GA/XMLNAME-2027-Summer-Leadership-Program-_JR100566",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "PROGRAMS-39",
+   "organization": "Sisterson & Co. LLP",
+   "url": "https://sisterson.bamboohr.com/careers/59",
+   "attempts": "BambooHR posting not fetched (session network blocks provider hosts). Rolling, with no closing date, so it needs live confirmation, which I could not get. https://sisterson.bamboohr.com/careers/59",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "PROGRAMS-40",
+   "organization": "Sisterson & Co. LLP",
+   "url": "https://sisterson.bamboohr.com/careers/60",
+   "attempts": "BambooHR posting not fetched (session network blocks provider hosts). Rolling, with no closing date, so it needs live confirmation, which I could not get. https://sisterson.bamboohr.com/careers/60",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "PROGRAMS-41",
+   "organization": "Touro College of Pharmacy / Touro University",
+   "url": "https://tourocollege.az1.qualtrics.com/jfe/form/SV_88jbNmOYtziaNG6",
+   "attempts": "Qualtrics form not fetched (network blocked). WebSearch found only the 2026 cycle (official tcop.touro.edu/pharmd/pre-pharmd: deadline January 12, 2026, program May 26–28, 2026). No source corroborates a 2027 application or a February 16, 2027 deadline. Need a manual check of the Qualtrics form for 'survey is not currently active' and of the pre-pharmd page. https://tourocollege.az1.qualtrics.com/jfe/form/SV_88jbNmOYtziaNG6",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "AMBASSADORS-1",
+   "organization": "Word of Life Bible Institute",
+   "url": "https://wordoflife.formstack.com/forms/student_ambassador_application",
+   "attempts": "Could not load the Formstack form. Searches of wordoflife.edu (scholarships page, financial aid brochures, student-leadership-program) found no 'Student Ambassador' scholarship or 2027–28 cycle info. With no published deadline and no positive confirmation that the form is live, the listing needs a manual check of the Formstack URL. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RESEARCH-7",
+   "organization": "The Rockefeller University / CUNY Hunter College",
+   "url": "https://hunterresearchscholars.rockefeller.edu/",
+   "attempts": "The official program page rockefeller.edu/outreach/hunter-x-rockedu-scholars/ is indexed as saying 'Applications for Hunter x RockEDU Scholars 2026 are closed' (2026 cycle ran 26 Feb–6 Aug 2026; freshmen/sophomores at CUNY Hunter). No indexed source confirms a 2027 cycle or the Jan 4, 2027 5:00pm ET deadline. The application host hunterresearchscholars.rockefeller.edu was unreachable. This may be a stale index. Recheck the application site directly. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RESEARCH-8",
+   "organization": "Cornell University / Einaudi Center",
+   "url": "https://cornell1.my.site.com/stud/createApp?id=a0VUS00000AY9OO",
+   "attempts": "A Finger Lakes 1 news report (fingerlakes1.com, 14 Oct 2026) says Cornell opened applications for the next Laidlaw cohort. The Einaudi timeline says applications open in October and are due in January; eligibility is first- and second-year Cornell students. No indexed official page shows the Jan 6, 2027 deadline (previous cycle: Jan 12/15, 2026). The Salesforce createApp link could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RESEARCH-10",
+   "organization": "Dartmouth College — Leslie Center for the Humanities",
+   "url": "https://leslie.dartmouth.edu/students/student-research-fellows-nineteenth-century-studies-2027-28",
+   "attempts": "An official Leslie Center page titled 'Student Research Fellows in Nineteenth-Century Studies - 2027-28' exists (indexed at leslie.dartmouth.edu/students/student-research-fellows-nineteenth-century-studies-2026-27). It covers sophomore-year fellows: one C19 course prerequisite, a statement of purpose of up to 500 words to Profs. McGillen and Patyk, and final selection by mid-May 2027. The March 29, 2027 deadline did not appear in any snippet. Note that the indexed URL slug differs from the row URL (…-2027-28), which could not be fetched to check. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RESEARCH-12",
+   "organization": "Princeton University / Office of Undergraduate Research",
+   "url": "https://ourapps.princeton.edu/signup.php",
+   "attempts": "No indexed 2026–27 mentee signup page or deadline was found. Princeton pages say mentees sign up via undergraduateresearch.princeton.edu, and a ReMatch meal event was held 18 Nov 2026. The row itself says registration 'typically closes in early November', which is before today (Dec 12). Liveness can't be positively confirmed, and there's no concrete closed evidence either. The ourapps.princeton.edu signup is likely behind login. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-7",
+   "organization": "Spencer Educational Foundation",
+   "url": "https://aim.applyists.net/spencer",
+   "attempts": "Official spencered.org pages (/our-programs, /scholarships) are indexed only with the 2026 cycle (Oct 1, 2025–Jan 31, 2026 / Feb 3, 2026), plus the limited $5,000 awards for top freshman/sophomore applicants. Only an aggregator (opportunitiesfeed.com, 1 Oct 2026) gives a 2027 window of 1 Oct 2026–15 Jan 2027. The ISTS portal aim.applyists.net/spencer could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-10",
+   "organization": "University of Mississippi — Mississippi Excellence in Teaching Program",
+   "url": "https://www.metp.olemiss.edu/transfer",
+   "attempts": "Official page metp.olemiss.edu/transfer is indexed describing the Transfer and Off-Cycle Admissions application for students applying before the start of their junior year (fewer than 61 graded hours per the FAQ), considered as scholarship availability allows. There is no deadline, and without fetching the page I couldn't positively confirm that the application form is currently live. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-12",
+   "organization": "North Dakota State University — College of Agriculture, Food Systems and Natural Resources",
+   "url": "https://ndsu.academicworks.com/opportunities/40252",
+   "attempts": "Indexed NDSU AcademicWorks pages for the Bill and Geri Harbeke Agricultural Scholarship are older opportunity IDs (35597, 24369, 31805; one with a Mar 1, 2025 deadline). Eligibility is sophomores at the time of disbursement with a 3.0+ GPA. Opportunity 40252 (row URL) and its Mar 1, 2027 deadline could not be fetched or confirmed. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-13",
+   "organization": "Wayne State College",
+   "url": "https://wsc.academicworks.com/opportunities/8239",
+   "attempts": "Wayne State College's AcademicWorks indexes an older listing (opportunities/6898, deadline 02/01/2026, $575) for freshmen/sophomores in collegiate theatre. That listing also says 'applicant must be a returning student'. Other wsc.academicworks listings show 01/04/2027 deadlines. Opportunity 8239 (row URL) could not be fetched to confirm this award is in the 2027–28 cycle. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-15",
+   "organization": "Tyler Junior College",
+   "url": "https://tjc.academicworks.com/opportunities/143859",
+   "attempts": "Indexed TJC AcademicWorks listings for the June Roberts Theater Arts Endowed Scholarship are other IDs (143555, 142806). BigFuture shows an older cycle (10/1/2025–4/1/2026) for Smith County residents. Opportunity 143859 (row URL) could not be fetched, and the Cates Biology award was not found. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-16",
+   "organization": "Western Kentucky University",
+   "url": "https://wku.co1.qualtrics.com/jfe/form/SV_23QxJyYExHzlfZY",
+   "attempts": "WKU AcademicWorks has several Alan Miller listings. The official WKU English page historically gave a Sept 15 deadline (2021) for the Alan Miller fund, which is for an incoming freshman English major. Only an aggregator (wemakescholars) shows Jan 1, 2027. The Qualtrics form could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-17",
+   "organization": "University of Central Missouri",
+   "url": "https://ucmo.academicworks.com/users/sign_in",
+   "attempts": "UCM AcademicWorks indexes the Aaron Slater Endowed Scholarship (opportunities/36125, 36915) for freshmen and sophomores in Aviation, Business, or Computer Science, with an amount that varies. No indexed source shows the Feb 1, 2027 deadline. The portal sign-in URL could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-18",
+   "organization": "Middle Tennessee State University",
+   "url": "https://mtsu.scholarships.ngwebsolutions.com/Scholarships/Search",
+   "attempts": "The MTSU Marketing Dept scholarships page (mtsu.edu/marketing/scholarships.php) lists the J.D. and Marge Vance Scholarship as 'Application required'. The indexed deadline is Fri, Feb 13, 2026 by 4:30 p.m. (previous cycle). No class-year restriction appeared in the snippet, and the Mar 1, 2027 deadline and sophomore gate were not confirmed. The NGWeb portal could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-19",
+   "organization": "University of Southern Mississippi",
+   "url": "https://usm.academicworks.com/users/sign_in",
+   "attempts": "The USM AcademicWorks portal (usm.academicworks.com) indexes many endowed scholarships with a 03/01/2027 deadline, which fits the row. The New Century, T.H.I.N. and Jill Thompson awards were not individually confirmed. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-20",
+   "organization": "Southern Illinois University Carbondale",
+   "url": "https://siu.academicworks.com/opportunities/39276",
+   "attempts": "BigFuture lists the Jean Rendleman Home Economics Scholarship for SIU Carbondale sophomores (3.0 GPA). Fastweb marks it 'not currently active' (third-party, not conclusive). siu.academicworks.com/opportunities/39276 could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-21",
+   "organization": "Cal Poly Pomona",
+   "url": "https://cpp.scholarships.ngwebsolutions.com/",
+   "attempts": "Mar 2, 2027 is confirmed only for CPP EOP scholarships (cpp.edu/ssep/eop/scholarships.shtml: Oct 1, 2026–Mar 2, 2027). For the general Bronco Scholarship Portal, the search found only that it reopens Oct 1 for 2027–28, with no confirmed general deadline. The named tracks were not confirmed. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "SCHOLARSHIPS-22",
+   "organization": "National Federation of Music Clubs",
+   "url": "https://forms.nfmc-music.org/forms/new/VXhUcEh3d1p0TXJmYWRYSzhsZVV0QT09/Y2tzS09JbThQd1hWb0FNait1M3Q4Zz09",
+   "attempts": "Indexed NFMC requirements sheet ST-6-2 (nfmc-music.org/wp-content/uploads/2026/03/ST-6-2.pdf) gives Mar 1 as the deadline. However, the indexed 2026 version appears to describe age-based eligibility (19 to under 26) rather than the college-sophomore gate. Older versions and aggregators say college sophomore music-education major, $10 fee, and NFMC membership. The forms.nfmc-music.org link could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "WOMEN-6",
+   "organization": "PwC UK",
+   "url": "https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026144EXTERNALENUK",
+   "attempts": "PwC UK Women in Business 2027 listings (Gradcracker, targetjobs, Bright Network) describe a three-day paid programme in Spring/April 2027 with a deadline of 'Ongoing'. I found no 'Workforce Consulting' stream (only Management, Technology, Advisory and Consulting, and others). One summary said listings mention 'graduating in 2027 or already graduated', which would be out of scope if accurate, but it may come from another programme. The PwC hvhapply link could not be fetched. WebFetch failed (getaddrinfo ENOTFOUND: host not in this session's allowed network) for the application URL, so live form state could not be checked directly; evidence is from WebSearch indexes of official pages.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "WOMEN-7",
+   "organization": "PwC UK",
+   "url": "https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026137EXTERNALENUK",
+   "attempts": "WebFetch could not reach the provider host (jobs.pwc.co.uk): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'No deadline published; applications currently open (check before applying)' was not re-confirmed. URL: https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026137EXTERNALENUK | WebSearch (third-party only): TargetJobs/Gradcracker/HigherIn list 'Women in Business Programme 2027' streams (incl. Tax, Audit and Assurance, Management Consulting, Risk and Compliance, Actuarial) with rolling/'Ongoing' deadline and 'may close early'; official pwc.co.uk diversity-programmes page cites Spring 2027 start. No official confirmation that this jobSeqNo is still accepting applications (row has no deadline, so positive confirmation is required).",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "WOMEN-8",
+   "organization": "PwC UK",
+   "url": "https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026131EXTERNALENUK",
+   "attempts": "WebFetch could not reach the provider host (jobs.pwc.co.uk): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'No deadline published; applications currently open (check before applying)' was not re-confirmed. URL: https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026131EXTERNALENUK | WebSearch (third-party only): TargetJobs/Gradcracker/HigherIn list 'Women in Business Programme 2027' streams (incl. Tax, Audit and Assurance, Management Consulting, Risk and Compliance, Actuarial) with rolling/'Ongoing' deadline and 'may close early'; official pwc.co.uk diversity-programmes page cites Spring 2027 start. No official confirmation that this jobSeqNo is still accepting applications (row has no deadline, so positive confirmation is required).",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "WOMEN-9",
+   "organization": "PwC UK",
+   "url": "https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026135EXTERNALENUK",
+   "attempts": "WebFetch could not reach the provider host (jobs.pwc.co.uk): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'No deadline published; applications currently open (check before applying)' was not re-confirmed. URL: https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026135EXTERNALENUK | WebSearch (third-party only): TargetJobs/Gradcracker/HigherIn list 'Women in Business Programme 2027' streams (incl. Tax, Audit and Assurance, Management Consulting, Risk and Compliance, Actuarial) with rolling/'Ongoing' deadline and 'may close early'; official pwc.co.uk diversity-programmes page cites Spring 2027 start. No official confirmation that this jobSeqNo is still accepting applications (row has no deadline, so positive confirmation is required).",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "WOMEN-10",
+   "organization": "PwC UK",
+   "url": "https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026136EXTERNALENUK",
+   "attempts": "WebFetch could not reach the provider host (jobs.pwc.co.uk): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'No deadline published; applications currently open (check before applying)' was not re-confirmed. URL: https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026136EXTERNALENUK | WebSearch (third-party only): TargetJobs/Gradcracker/HigherIn list 'Women in Business Programme 2027' streams (incl. Tax, Audit and Assurance, Management Consulting, Risk and Compliance, Actuarial) with rolling/'Ongoing' deadline and 'may close early'; official pwc.co.uk diversity-programmes page cites Spring 2027 start. No official confirmation that this jobSeqNo is still accepting applications (row has no deadline, so positive confirmation is required).",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "WOMEN-11",
+   "organization": "PwC UK",
+   "url": "https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026134EXTERNALENUK",
+   "attempts": "WebFetch could not reach the provider host (jobs.pwc.co.uk): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'No deadline published; applications currently open (check before applying)' was not re-confirmed. URL: https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026134EXTERNALENUK | WebSearch (third-party only): TargetJobs/Gradcracker/HigherIn list 'Women in Business Programme 2027' streams (incl. Tax, Audit and Assurance, Management Consulting, Risk and Compliance, Actuarial) with rolling/'Ongoing' deadline and 'may close early'; official pwc.co.uk diversity-programmes page cites Spring 2027 start. No official confirmation that this jobSeqNo is still accepting applications (row has no deadline, so positive confirmation is required).",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "WOMEN-12",
+   "organization": "PwC UK",
+   "url": "https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026130EXTERNALENUK",
+   "attempts": "WebFetch could not reach the provider host (jobs.pwc.co.uk): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'No deadline published; applications currently open (check before applying)' was not re-confirmed. URL: https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026130EXTERNALENUK | WebSearch (third-party only): TargetJobs/Gradcracker/HigherIn list 'Women in Business Programme 2027' streams (incl. Tax, Audit and Assurance, Management Consulting, Risk and Compliance, Actuarial) with rolling/'Ongoing' deadline and 'may close early'; official pwc.co.uk diversity-programmes page cites Spring 2027 start. No official confirmation that this jobSeqNo is still accepting applications (row has no deadline, so positive confirmation is required).",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-7",
+   "organization": "Wayne State College",
+   "url": "https://wsc.academicworks.com/opportunities/7820",
+   "attempts": "WebFetch could not reach the provider host (wsc.academicworks.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'May 1, 2027 final; December 1, 2026 general freshmen scholarship priority' was not re-confirmed. URL: https://wsc.academicworks.com/opportunities/7820 | Note: the December 1, 2026 general priority date in deadline_text has passed; the May 1, 2027 final date is still in the future if accurate.",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-8",
+   "organization": "RMIT University / IDEA",
+   "url": "https://courseworkscholarshipsoffice.formstack.com/forms/2027_idea_excellence",
+   "attempts": "WebFetch could not reach the provider host (courseworkscholarshipsoffice.formstack.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'January 17, 2027 at 11:59 PM (provider timezone not stated)' was not re-confirmed. URL: https://courseworkscholarshipsoffice.formstack.com/forms/2027_idea_excellence",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-9",
+   "organization": "UNCF / Fidelity Investments",
+   "url": "https://opportunities.uncf.org/s/program-landing-page?id=a2iiM000000DsyfQAC",
+   "attempts": "WebFetch could not reach the provider host (opportunities.uncf.org): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'January 28, 2027 at 11:59 PM EST' was not re-confirmed. URL: https://opportunities.uncf.org/s/program-landing-page?id=a2iiM000000DsyfQAC",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-10",
+   "organization": "American Meteorological Society",
+   "url": "https://apply.ametsoc.org/prog/ams_first-year_undergraduate_scholarship/",
+   "attempts": "WebFetch could not reach the provider host (apply.ametsoc.org): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'January 31, 2027 at 11:59 PM EST' was not re-confirmed. URL: https://apply.ametsoc.org/prog/ams_first-year_undergraduate_scholarship/",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-11",
+   "organization": "University of North Texas / Terry Foundation",
+   "url": "https://unt.jotformgov.com/262565700036857",
+   "attempts": "WebFetch could not reach the provider host (unt.jotformgov.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'December 31, 2026, 11:59 PM CST (student application/transcripts); January 4, 2027, 11:59 PM CST (recommendation)' was not re-confirmed. URL: https://unt.jotformgov.com/262565700036857 | Note: the December 31, 2026 deadline is 19 days out, so not yet CLOSING SOON (threshold is on or before 2026-12-26).",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-12",
+   "organization": "Northeastern State University Foundation",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhbN5zIxutp34Urs5s6RvKExH4-uTTlXnHTUSP21p2Zdw_SQ/viewform",
+   "attempts": "WebFetch could not reach the provider host (docs.google.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'March 1, 2027 (priority); May 1, 2027 (final)' was not re-confirmed. URL: https://docs.google.com/forms/d/e/1FAIpQLSdhbN5zIxutp34Urs5s6RvKExH4-uTTlXnHTUSP21p2Zdw_SQ/viewform",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-13",
+   "organization": "Lander University Foundation / College of Nursing",
+   "url": "https://lander.academicworks.com/opportunities/9920",
+   "attempts": "WebFetch could not reach the provider host (lander.academicworks.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'January 31, 2027 priority; named award final deadline August 20, 2027 (times and time zones not published)' was not re-confirmed. URL: https://lander.academicworks.com/opportunities/9920",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-14",
+   "organization": "Western Kentucky University",
+   "url": "https://www.wku.edu/english/pccas-cw.php",
+   "attempts": "WebFetch could not reach the provider host (www.wku.edu): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'January 1, 2027 published award/TopDollar deadline (use this earlier date); department lists February 1 admission/TopDollar and February 15 writing steps without a year — confirm those later steps' was not re-confirmed. URL: https://www.wku.edu/english/pccas-cw.php",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-15",
+   "organization": "James Madison University",
+   "url": "https://jmu.academicworks.com/opportunities/18388",
+   "attempts": "WebFetch could not reach the provider host (jmu.academicworks.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'February 1, 2027' was not re-confirmed. URL: https://jmu.academicworks.com/opportunities/18388",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-16",
+   "organization": "RMIT University / George Alexander Foundation",
+   "url": "https://CourseworkScholarshipsOffice.formstack.com/forms/2027_gaf",
+   "attempts": "WebFetch could not reach the provider host (courseworkscholarshipsoffice.formstack.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'January 31, 2027 at 11:59 PM (provider timezone not stated)' was not re-confirmed. URL: https://CourseworkScholarshipsOffice.formstack.com/forms/2027_gaf",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-17",
+   "organization": "Architecture and Design Foundation / Dallas AD EX",
+   "url": "https://www.dallasadex.org/education/scholarships-fellowships/applications/academic-scholarships/",
+   "attempts": "WebFetch could not reach the provider host (www.dallasadex.org): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'February 12, 2027 (time/timezone not published)' was not re-confirmed. URL: https://www.dallasadex.org/education/scholarships-fellowships/applications/academic-scholarships/",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-18",
+   "organization": "San Francisco State University / Genentech Foundation",
+   "url": "https://sfsu.co1.qualtrics.com/jfe/form/SV_bwHK09YqxI1qkOG",
+   "attempts": "WebFetch could not reach the provider host (sfsu.co1.qualtrics.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'March 31, 2027 (time and time zone not published)' was not re-confirmed. URL: https://sfsu.co1.qualtrics.com/jfe/form/SV_bwHK09YqxI1qkOG",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-19",
+   "organization": "Carroll University",
+   "url": "https://apply.carrollu.edu/register/fy-music-27",
+   "attempts": "WebFetch could not reach the provider host (apply.carrollu.edu): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'January 11, 2027 (time zone not stated)' was not re-confirmed. URL: https://apply.carrollu.edu/register/fy-music-27",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "RISING_FRESHMEN-20",
+   "organization": "Carroll University",
+   "url": "https://apply.carrollu.edu/register/art-photography-27",
+   "attempts": "WebFetch could not reach the provider host (apply.carrollu.edu): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'January 4, 2027 (time zone not stated)' was not re-confirmed. URL: https://apply.carrollu.edu/register/art-photography-27",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "STATE-3",
+   "organization": "Oklahoma — specified counties/schools",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSi74iK49hJrekeqcmIlfpm60UgcwF2ITn8N99q3YSDozsHQ/viewform",
+   "attempts": "WebFetch could not reach the provider host (docs.google.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'March 1, 2027' was not re-confirmed. URL: https://docs.google.com/forms/d/e/1FAIpQLSeSi74iK49hJrekeqcmIlfpm60UgcwF2ITn8N99q3YSDozsHQ/viewform",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "STATE-4",
+   "organization": "AK/AZ/CA/CO/HI/ID/NV/NM/ND/OR/SD/UT/WA/WY + eligible Pacific jurisdictions",
+   "url": "https://montana.academicworks.com/opportunities/30740",
+   "attempts": "WebFetch could not reach the provider host (montana.academicworks.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'January 7, 2027, 11:59 PM MST' was not re-confirmed. URL: https://montana.academicworks.com/opportunities/30740",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "STATE-5",
+   "organization": "Florida",
+   "url": "https://www.floridastudentfinancialaidsg.org/SAPHOME/SAPHOME",
+   "attempts": "WebFetch could not reach the provider host (www.floridastudentfinancialaidsg.org): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'August 31, 2027 (FFAA for 2027 graduates; earlier school service/transcript and midyear-graduate deadlines may apply)' was not re-confirmed. URL: https://www.floridastudentfinancialaidsg.org/SAPHOME/SAPHOME",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "STATE-6",
+   "organization": "South Carolina",
+   "url": "https://apply.che.sc.gov/",
+   "attempts": "WebFetch could not reach the provider host (apply.che.sc.gov): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'April 30, 2027 (safe submission date under weekend rule); published deadline May 1, 2027, before 11:59 PM' was not re-confirmed. URL: https://apply.che.sc.gov/",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "STATE-7",
+   "organization": "Nebraska",
+   "url": "https://goodrich.smapply.org/",
+   "attempts": "WebFetch could not reach the provider host (goodrich.smapply.org): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'February 26, 2027, 5:00 PM CST' was not re-confirmed. URL: https://goodrich.smapply.org/",
+   "consecutive_weeks": 1
+  },
+  {
+   "id": "STATE-8",
+   "organization": "Virginia",
+   "url": "https://jmu.academicworks.com/opportunities/18086",
+   "attempts": "WebFetch could not reach the provider host (jmu.academicworks.com): getaddrinfo ENOTFOUND (host outside this session's allowed network domains). Stopped fetching after two hosts (jobs.pwc.co.uk, wsc.academicworks.com) failed the same way, per tool guidance. No official-page evidence obtained; listed deadline 'February 1, 2027, including FAFSA' was not re-confirmed. URL: https://jmu.academicworks.com/opportunities/18086",
+   "consecutive_weeks": 1
+  }
+ ],
+ "pending_candidates": [
+  {
+   "section": "PROGRAMS",
+   "organization": "Aetna / CVS Health",
+   "program": "Virtual Underwriting Externship — Intro to Insurance & Underwriting (Winter 2027)",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Aetna-CVS-Health-Virtual-Underwriting-Externship-Program---Intro-to-Insurance---Underwriting_R1086685",
+   "row": "| 🔥 **[CLOSING SOON]** | Aetna / CVS Health | Virtual Underwriting Externship — Intro to Insurance & Underwriting, Winter 2027 (Current sophomores; sophomore standing with December 2028–May 2029 graduation; unpaid; 3-week virtual program, Tue–Thu 3:00–4:30 PM ET, January 26–February 11, 2027; must attend all sessions; resume + on-demand video interview; completers get priority in underwriting internship recruiting) — Deadline: December 18, 2026 (11:59 PM ET; tentative, rolling review, may close earlier if spots fill) | Externship | Remote (Virtual) | <a href=\"https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Aetna-CVS-Health-Virtual-Underwriting-Externship-Program---Intro-to-Insurance---Underwriting_R1086685\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "Undergraduates with sophomore standing (Dec 2028–May 2029 graduation); available for all session dates",
+   "deadline": "December 18, 2026",
+   "verified_at": "2026-12-12T12:00:00-05:00",
+   "application_evidence": "Official Workday posting R1086685 and its /apply page are indexed. The posting text says applications are reviewed on a rolling basis and close tentatively Friday, December 18 at 11:59 p.m. ET, with sessions January 26–28, February 2–4 and February 9–11. Verified from the search-engine index of the official ATS posting. WebFetch could not reach the provider host from this session (DNS blocked), so the main session should re-open the URL before publishing.",
+   "evidence_urls": [
+    "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Aetna-CVS-Health-Virtual-Underwriting-Externship-Program---Intro-to-Insurance---Underwriting_R1086685",
+    "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Aetna-CVS-Health-Virtual-Underwriting-Externship-Program---Intro-to-Insurance---Underwriting_R1086685/apply",
+    "https://jobs.cvshealth.com/us/en/students---internship-opportunities"
+   ],
+   "niche_score": 2,
+   "niche_reasons": [
+    "insurance/underwriting field",
+    "sophomore-only gate"
+   ],
+   "source_agent": "discover_finance",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Coaction Specialty Insurance",
+   "program": "Summer Externship Program — Sophomores (2027)",
+   "url": "https://coaction.wd1.myworkdayjobs.com/en-US/Coaction/job/Morristown-NJ/Summer-Externship-Program--Sophomores-Rising-Juniors-_JR101013",
+   "row": "| ✅ **[OPEN]** | Coaction Specialty Insurance | Summer Externship Program — Sophomores, 2027 (Current college sophomores only; expected graduation May 2029; 3.0+ GPA; two-day onsite introduction to property & casualty insurance, June 15–16, 2027: underwriting, claims, finance, actuarial and technology shadowing; pay not stated; must be able to attend onsite) — Deadline: No deadline published (live application) | Externship | Morristown, NJ (in-person) | <a href=\"https://coaction.wd1.myworkdayjobs.com/en-US/Coaction/job/Morristown-NJ/Summer-Externship-Program--Sophomores-Rising-Juniors-_JR101013\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "Current sophomores on track to graduate May 2029; 3.0 GPA; onsite in Morristown, NJ",
+   "deadline": "No deadline published (live application)",
+   "verified_at": "2026-12-12T12:00:00-05:00",
+   "application_evidence": "Official Coaction Workday posting JR101013 (posted Oct 23, 2026) is indexed with the June 15–16, 2027 dates, sophomore/May-2029 gate and 3.0 GPA. The title says 'Sophomores/Rising Juniors', but the body names only current sophomores; aggregator copies conflict (Aug 4–5 dates, May 2028 graduation). Verified from the search-engine index of the official ATS posting. WebFetch could not reach the provider host from this session (DNS blocked), so the main session should re-open the URL before publishing.",
+   "evidence_urls": [
+    "https://coaction.wd1.myworkdayjobs.com/en-US/Coaction/job/Morristown-NJ/Summer-Externship-Program--Sophomores-Rising-Juniors-_JR101013"
+   ],
+   "niche_score": 3,
+   "niche_reasons": [
+    "mid-size specialty insurer, not on major aggregators' curated lists",
+    "insurance/risk field",
+    "sophomore-only gate"
+   ],
+   "source_agent": "discover_finance",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "IMC Trading",
+   "program": "2027 Launchpad — Quant Trading Program (Chicago)",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101",
+   "row": "| ✅ **[OPEN]** | IMC Trading | 2027 Launchpad — Quant Trading Program, Chicago (Second-year undergraduates; penultimate year in Summer 2028, i.e. graduating September 2028–July 2029; two-day in-person discovery program, March 18–19, 2027; travel and accommodation covered; possible accelerated interview for Summer 2028 internship; rolling review) — Deadline: No deadline published (live application) | Discovery Program | Chicago, IL (in-person) | <a href=\"https://job-boards.eu.greenhouse.io/imc/jobs/5040483101\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "Second-year university students (graduating Sep 2028–Jul 2029)",
+   "deadline": "No deadline published (live application)",
+   "verified_at": "2026-12-12T12:00:00-05:00",
+   "application_evidence": "Official Greenhouse application page (job 5040483101) and imc.com/us/careers/jobs/5040483101 are indexed. The application asks about attendance in Chicago on March 18–19. IMC's US Launchpad page describes the programme for second-year students and says review is rolling. Verified from the search-engine index of the official ATS posting. WebFetch could not reach the provider host from this session (DNS blocked), so the main session should re-open the URL before publishing.",
+   "evidence_urls": [
+    "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101",
+    "https://www.imc.com/us/careers/jobs/5040483101",
+    "https://www.imc.com/us/careers/students-graduates/programs/launchpad"
+   ],
+   "niche_score": 1,
+   "niche_reasons": [
+    "explicit second-year gate"
+   ],
+   "source_agent": "discover_finance",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "IMC Trading",
+   "program": "2027 Launchpad — Software Engineer Program (Chicago)",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+   "row": "| ✅ **[OPEN]** | IMC Trading | 2027 Launchpad — Software Engineer Program, Chicago (Second-year undergraduates; penultimate year in Summer 2028, i.e. graduating September 2028–July 2029; in-person discovery program, March 31–April 1/2, 2027 (IMC pages differ on the end date); travel and accommodation covered; possible accelerated interview for Summer 2028 SWE internship; rolling review) — Deadline: No deadline published (live application) | Discovery Program | Chicago, IL (in-person) | <a href=\"https://job-boards.eu.greenhouse.io/imc/jobs/5039502101\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "Second-year university students (graduating Sep 2028–Jul 2029)",
+   "deadline": "No deadline published (live application)",
+   "verified_at": "2026-12-12T12:00:00-05:00",
+   "application_evidence": "Official Greenhouse application page (job 5039502101) is indexed and asks about attendance on March 31–April 2. The IMC US Launchpad page lists the software event for second-years with rolling review. Verified from the search-engine index of the official ATS posting. WebFetch could not reach the provider host from this session (DNS blocked), so the main session should re-open the URL before publishing.",
+   "evidence_urls": [
+    "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+    "https://www.imc.com/us/careers/jobs/5039502101",
+    "https://www.imc.com/us/careers/students-graduates/programs/launchpad"
+   ],
+   "niche_score": 1,
+   "niche_reasons": [
+    "explicit second-year gate"
+   ],
+   "source_agent": "discover_finance",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Macfarlanes",
+   "program": "First Year Insight Scheme 2027",
+   "url": "https://www.macfarlanes.com/join-us/early-careers/apply/",
+   "row": "| ✅ **[OPEN]** | Macfarlanes | First Year Insight Scheme 2027 — Deadline: January 15, 2027 (time not published on firm page; third-party listing says 11:59 PM GMT) | Paid One-Week Insight Scheme, June 28–July 2, 2027 (First-year students on a three-year degree or second-year students on a four-year degree; any discipline; UK right to work required — student-visa holders only if outside term time; £545 for the week per firm page; online form + online assessment + telephone interview) | London, UK (in-person) | <a href=\"https://www.macfarlanes.com/join-us/early-careers/apply/\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "First-year of 3-year degree or second-year of 4-year degree; any subject; UK right to work",
+   "deadline": "January 15, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: medium. Official Macfarlanes First Year Insight Scheme page: applications open Monday 2 November 2026, close Friday 15 January 2027; scheme 28 June–2 July 2027; FAQ gives year-of-study gate. Direct form URL not confirmed (apply hub linked). Note an aggregator shows £525 and one shows 29 Jan close; firm page says £545 / 15 Jan.",
+   "evidence_urls": [
+    "https://www.macfarlanes.com/join-us/early-careers/first-year-insight-scheme/",
+    "https://www.macfarlanes.com/join-us/early-careers/early-careers-faqs/",
+    "https://www.macfarlanes.com/join-us/early-careers/apply/"
+   ],
+   "niche_score": 2,
+   "niche_reasons": [
+    "international (UK) with explicit first-year gate",
+    "law (under-served field)"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Simmons & Simmons",
+   "program": "Spring Insight Scheme 2027 — London",
+   "url": "https://www.simmons-simmons.com/en/graduates",
+   "row": "| ✅ **[OPEN]** | Simmons & Simmons | Spring Insight Scheme 2027 — London — Deadline: January 31, 2027 (time not published) | Paid Two-Day Insight Workshop, April 20–21, 2027 (First-year law students; first- and second-year non-law students; ~20 places; £150 for the two days) | London, UK (in-person) | <a href=\"https://www.simmons-simmons.com/en/graduates\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "First-year law; first/second-year non-law",
+   "deadline": "January 31, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: medium. Official graduates page: 'Applications open from 10 December 2026 - 31 January 2027', Apply now button under spring insight scheme; FAQ: aimed at first-year law and first/second-year non-law students, 1 scheme ~20 places. Window opened 2 days ago, so live now; direct ATS link not captured.",
+   "evidence_urls": [
+    "https://www.simmons-simmons.com/en/graduates",
+    "https://www.simmons-simmons.com/en/graduates/faq"
+   ],
+   "niche_score": 2,
+   "niche_reasons": [
+    "international (UK) with explicit first-year gate",
+    "law"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Addleshaw Goddard",
+   "program": "Insight Days 2027 (Virtual UK & Ireland / London / Manchester / Scotland)",
+   "url": "https://joinus.addleshawgoddard.com/jobs/2027-virtual-insight-day-london-england-united-kingdom-dublin-county-dublin-ireland-edinburgh-scotland-glasgow-leeds-manchester",
+   "row": "| ✅ **[OPEN]** | Addleshaw Goddard | Insight Days 2027 — Virtual (UK & Ireland) plus In-Person London, Manchester and Scotland — Deadline: January 29, 2027 (12:00 PM UK time) | Insight Day; London March 15, Scotland March 19, Manchester March 22, Virtual March 24, 2027 (England: first-year law or first-/second-year non-law students; Scotland/Ireland: first- or second-year students in any discipline per job posting — careers page wording differs for Scotland; one Insight Day application per round) | Virtual (UK & Ireland) or London / Manchester / Scotland, UK (in-person) | <a href=\"https://joinus.addleshawgoddard.com/jobs/2027-virtual-insight-day-london-england-united-kingdom-dublin-county-dublin-ireland-edinburgh-scotland-glasgow-leeds-manchester\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "England: first-year law or first/second-year non-law; Scotland & Ireland: first/second-year any discipline",
+   "deadline": "January 29, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: high. Official careers and apply pages: applications opened 1 October 2026, close midday 29 January 2027; individual ATS job postings on joinus.addleshawgoddard.com for London, North (Manchester) and Virtual 2027 Insight Days. Linked the virtual posting (widest eligibility). Same application round covers all locations, so grouped as one row.",
+   "evidence_urls": [
+    "https://earlycareers.addleshawgoddard.com/careers/insight-days/",
+    "https://earlycareers.addleshawgoddard.com/apply/",
+    "https://joinus.addleshawgoddard.com/jobs/2027-london-insight-day-london-england-united-kingdom"
+   ],
+   "niche_score": 3,
+   "niche_reasons": [
+    "international (UK & Ireland) with explicit first/second-year gate",
+    "law",
+    "ATS posting only on firm portal"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Covington & Burling",
+   "program": "CovInsights 2027 — London",
+   "url": "https://www.cov.com/en/careers/lawyers/london/our-opportunities/covinsights",
+   "row": "| ✅ **[OPEN]** | Covington & Burling | CovInsights 2027 — London — Deadline: March 12, 2027 (time not published) | Two-Day Legal Insight Programme, April 7–8, 2027 (First-year law students and second-year non-law students not yet eligible for vacation schemes; format described as virtual in one firm source and interactive two-day programme in another — confirm) | London, UK / Virtual (format to confirm) | <a href=\"https://www.cov.com/en/careers/lawyers/london/our-opportunities/covinsights\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "First-year law; second-year non-law",
+   "deadline": "March 12, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: medium. Official CovInsights page: 'Applications open from 28 August 2026 – 12 March 2027. The programme will run from 7-8 April 2027'; applications via firm online portal.",
+   "evidence_urls": [
+    "https://www.cov.com/en/careers/lawyers/london/our-opportunities/covinsights",
+    "https://www.cov.com/en/careers/lawyers/london/apply"
+   ],
+   "niche_score": 2,
+   "niche_reasons": [
+    "international (UK) with explicit first-year gate",
+    "law"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Bristows",
+   "program": "IP Workshop for First Year Undergraduates (Online) — 2027",
+   "url": "https://www.bristows.com/events/ip-workshop-for-first-years/",
+   "row": "| ✅ **[OPEN]** | Bristows | IP Workshop for First Year Undergraduates (Online) — June 11, 2027 — Deadline: May 14, 2027 (time not published) | One-Day Intellectual Property Law Workshop (First-year undergraduates only; all degree disciplines; online form + short video interview; places not offered on a rolling basis) | Remote (Virtual) | <a href=\"https://www.bristows.com/events/ip-workshop-for-first-years/\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "First-year undergraduates, any discipline",
+   "deadline": "May 14, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: medium. Official Bristows event page: 'Applications for the IP workshop will close on Friday 14 May 2027', event online Friday 11 June 2027 09:30, 'eligible ... if you are a first year undergraduate, all degree disciplines'. LawCareers.Net feature corroborates applications open now. Bristows has two first-year workshop URLs indexed; confirm the linked one is the 2027 page.",
+   "evidence_urls": [
+    "https://www.bristows.com/events/ip-workshop-for-first-years/",
+    "https://www.bristows.com/career_path/ip-workshop-for-first-year-undergraduates/"
+   ],
+   "niche_score": 3,
+   "niche_reasons": [
+    "international (UK) with explicit first-year gate",
+    "law / IP (under-served)",
+    "mid-size specialist firm"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Willkie Farr & Gallagher",
+   "program": "London First Year Insight Day 2027",
+   "url": "https://willkie.hr.candidats.io/roles",
+   "row": "| ✅ **[OPEN]** | Willkie Farr & Gallagher | London First-Year Insight Day 2027 — Deadline: January 25, 2027 (11:59 PM GMT per third-party listing; firm page gives date only) | Insight Day, April 14, 2027 (First-year law students or second-year non-law students; overview of firm, trainee life and main practice areas) | London, UK (in-person) | <a href=\"https://willkie.hr.candidats.io/roles\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "First-year law; second-year non-law",
+   "deadline": "January 25, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: medium. Official Willkie UK early-careers page: Insight Day at London office Wednesday 14 April 2027; eligibility first-year law or second-year non-law; deadline Monday 25 January 2027; page states applications are open; application link willkie.hr.candidats.io/roles.",
+   "evidence_urls": [
+    "https://www.willkie.com/careers/legal-professional/early-careers/discover-more-and-apply/united-kingdom"
+   ],
+   "niche_score": 2,
+   "niche_reasons": [
+    "international (UK) with explicit first-year gate",
+    "law"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Mayer Brown",
+   "program": "London First Year Insight Event (Virtual) 2027",
+   "url": "https://www.mayerbrown.com/en/careers/students-and-graduates/europe",
+   "row": "| ✅ **[OPEN]** | Mayer Brown | London First Year Insight Event (Virtual) — April 21, 2027 — Deadline: January 31, 2027 (11:59 PM per third-party listing) | Virtual Insight Event (Exclusively first-year law students and penultimate-year non-law students; meet partners, associates, trainees and graduate recruitment) | Remote (Virtual) | <a href=\"https://www.mayerbrown.com/en/careers/students-and-graduates/europe\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "First-year law; penultimate-year non-law",
+   "deadline": "January 31, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: medium. Official Mayer Brown Europe careers page: 'Application opens: 1 September 2026 Deadline: 31 January 2027 Apply online'; event 21 April 2027; exclusively for first-year law and penultimate-year non-law students. Note: non-law track is 'penultimate year' (second year of a three-year degree) — law track is the explicit first-year gate.",
+   "evidence_urls": [
+    "https://www.mayerbrown.com/en/careers/students-and-graduates/europe"
+   ],
+   "niche_score": 2,
+   "niche_reasons": [
+    "international (UK) with explicit first-year gate",
+    "law"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Freshfields",
+   "program": "UK First Years Insight Scheme 2027",
+   "url": "https://www.freshfields.com/en/your-career/united-kingdom/early-careers/first-years-insight-scheme",
+   "row": "| ✅ **[OPEN]** | Freshfields | UK First Years Insight Scheme 2027 — Deadline: February 12, 2027 (time not published) | Two-Day Insight Scheme, April 7–8, 2027 (First-year undergraduates only, any degree discipline; second-years on four-year courses NOT eligible; non-rolling review after window closes) | London, UK (in-person) | <a href=\"https://www.freshfields.com/en/your-career/united-kingdom/early-careers/first-years-insight-scheme\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "First-year undergraduates only; any discipline",
+   "deadline": "February 12, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: medium. Official Freshfields UK First Years Insight Scheme page: opens 30 November 2026, closes 12 February 2027; programme 7 and 8 April 2027; non-rolling; first-year only, second-year of four-year courses not eligible.",
+   "evidence_urls": [
+    "https://www.freshfields.com/en/your-career/united-kingdom/early-careers/first-years-insight-scheme"
+   ],
+   "niche_score": 2,
+   "niche_reasons": [
+    "international (UK) with explicit first-year-only gate",
+    "law"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Osborne Clarke",
+   "program": "Insight Scheme 2027 (Bristol / London / Reading)",
+   "url": "https://join.osborneclarke.com/apply",
+   "row": "| ✅ **[OPEN]** | Osborne Clarke | Insight Scheme — Easter 2027 (Bristol, London, Reading) — Deadline: January 15, 2027 (1:59 PM UK time per scheme page; firm FAQ lists February 28, 2027 at 11:59 PM — apply by the earlier date) | Easter Insight Scheme, Mixed Virtual + In-Person (First-year law and second-year non-law students; online application + verbal and deductive reasoning tests; assessment centres February–March 2027) | Bristol / London / Reading, UK (hybrid) | <a href=\"https://join.osborneclarke.com/apply\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "First-year law; second-year non-law",
+   "deadline": "January 15, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: medium. Official join.osborneclarke.com Insight Scheme page: applications open 1 October 2026, close 13:59 15 January 2027; Apply page also lists 15 January 2027; FAQ lists 23:59 28 February 2027 (conflict). Using earliest date.",
+   "evidence_urls": [
+    "https://join.osborneclarke.com/insight-scheme",
+    "https://join.osborneclarke.com/apply",
+    "https://join.osborneclarke.com/faqs-and-contact"
+   ],
+   "niche_score": 3,
+   "niche_reasons": [
+    "international (UK) with explicit first-year gate",
+    "law",
+    "regional offices (Bristol/Reading)"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "Fidelity International",
+   "program": "2027 Spring Insight Programme — London",
+   "url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1451-2027-Spring-Insight-Programme-London-UK/en-GB",
+   "row": "| ✅ **[OPEN]** | Fidelity International | 2027 Spring Insight Programme — London — Deadline: January 31, 2027 (11:55 PM UK time; online tests must also be completed by then) | Asset Management Spring Insight Week, expected April 14–16, 2027 (TBC) (First-year students on a 3-year degree or second-year students on a 4-year degree, graduating 2029; any degree subject; UK right to work NOT required to apply; form + online tests + Zoom interview) | London, UK (in-person) | <a href=\"https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1451-2027-Spring-Insight-Programme-London-UK/en-GB\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "First-year of 3-year or second-year of 4-year degree (graduating 2029); any subject",
+   "deadline": "January 31, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: high. Official Oleeo (tal.net) posting opp/1451: closes Sunday 31 January 2027 at 23:55; expected dates 14–16 April 2027 TBC; first-year 3-year / second-year 4-year gate; no UK right to work needed to apply.",
+   "evidence_urls": [
+    "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1451-2027-Spring-Insight-Programme-London-UK/en-GB",
+    "https://careers.fidelityinternational.com/early-careers-overview/interns-and-insights/spring-insight-programme/"
+   ],
+   "niche_score": 1,
+   "niche_reasons": [
+    "international (UK) with explicit first-year gate"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "WOMEN",
+   "organization": "Fidelity International",
+   "program": "2027 Women in Investment Management Spring Insight Programme — London",
+   "url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1452-2027-Women-in-Investment-Management-Spring-Insight-Programme-London-UK/en-GB",
+   "row": "| ✅ **[OPEN]** | Fidelity International | 2027 Women in Investment Management Spring Insight Programme — London — Deadline: January 31, 2027 (11:55 PM UK time) | Women-Focused Investment Management Spring Insight, expected March 31–April 2, 2027 (First-year students on a 3-year degree or second-year students on a 4-year degree; any subject; form + online tests + interview) | London, UK (in-person) | <a href=\"https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1452-2027-Women-in-Investment-Management-Spring-Insight-Programme-London-UK/en-GB\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "Women; first-year of 3-year or second-year of 4-year degree",
+   "deadline": "January 31, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "VERIFICATION METHOD: WebFetch and curl were blocked for every provider host in this session (DNS/proxy refusal); evidence comes from the official page text as returned by WebSearch restricted to the provider's own domain. Confidence: medium. Official Oleeo (tal.net) posting opp/1452 indexed alongside opp/1451; same 31 January 2027 close; expected dates 31 March–2 April 2027. Year gate stated as same as the main Spring Insight posting per search summary — re-confirm on posting.",
+   "evidence_urls": [
+    "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1452-2027-Women-in-Investment-Management-Spring-Insight-Programme-London-UK/en-GB"
+   ],
+   "niche_score": 2,
+   "niche_reasons": [
+    "international (UK) with explicit first-year gate",
+    "women-focused, specific gate"
+   ],
+   "source_agent": "discover_international",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "RESEARCH",
+   "organization": "The Leadership Alliance",
+   "program": "James H. Wyche First Year Research Experience (FYRE), Summer 2027",
+   "url": "https://app.theleadershipalliance.org/",
+   "row": "| ✅ **[OPEN]** | The Leadership Alliance | James H. Wyche First Year Research Experience (FYRE), Summer 2027 (Current First-Year/Freshman Status; Leadership Alliance Minority-Serving/HBCU Partner Institutions Only; Full-Time; 3.0+ GPA; U.S. Citizen/Permanent Resident; PhD or MD-PhD Interest; Applied Through the SR-EIP Portal; Two Recommendation Letters) — Deadline: February 3, 2027 (11:59 PM ET) | Mentored Research (field varies by FYRE host site) | Leadership Alliance host institutions (in-person) | <a href=\"https://app.theleadershipalliance.org/\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "First-year (freshman status at application) full-time students at Leadership Alliance minority-serving/HBCU partner institutions; 3.0+ GPA; U.S. citizen/permanent resident; interest in PhD or MD-PhD",
+   "deadline": "February 3, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "Official Leadership Alliance SR-EIP page (via search summary): '2027 application opens November 1, 2026', deadline February 3, 2027; the page lists FYRE-only host sites with summer 2027 dates. SR-EIP instructions: 11:59 PM Eastern on Feb 3, 2027, full package incl. Fall 2026 transcripts. The portal app.theleadershipalliance.org is described as the application/registration portal for SR-EIP, FYRE and LANS. CAVEAT: no FYRE-specific 2027 page was found, so the Feb 3 deadline is taken from the shared SR-EIP cycle. The 2026 brochure also says to work through the campus Leadership Alliance coordinator.",
+   "evidence_urls": [
+    "https://theleadershipalliance.org/summer-research-early-identification-program",
+    "https://app.theleadershipalliance.org/SreipInstructions",
+    "https://theleadershipalliance.org/sites/default/files/2025-09/FYRE%202026%20brochure%20digital.pdf"
+   ],
+   "niche_score": 4,
+   "niche_reasons": [
+    "explicit first-year-only gate",
+    "restricted to MSI/HBCU partner institutions",
+    "lives on an institutional portal",
+    "not widely listed on big aggregators (unlike SR-EIP)"
+   ],
+   "source_agent": "discover_research_health",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "SCHOLARSHIPS",
+   "organization": "NOAA Office of Education",
+   "program": "Ernest F. Hollings Undergraduate Scholarship — 2027 Cohort",
+   "url": "https://www.noaa.gov/office-education/hollings-scholarship",
+   "row": "| ✅ **[OPEN]** | NOAA Office of Education | Ernest F. Hollings Undergraduate Scholarship — 2027 Cohort (Paid 10-Week NOAA Summer Internship + Conference Funding) | $9,500/year for junior and senior years | Current undergraduate sophomores at four-year institutions (or third-year in a five-year program); expected bachelor's graduation Dec 2028–Aug 2029; 3.0+ GPA; NOAA-related major; U.S. citizen | <a href=\"https://www.noaa.gov/office-education/hollings-scholarship\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | January 31, 2027 (11:59 PM ET) |",
+   "eligibility": "Undergraduate sophomores (or third-year in a five-year program); expected graduation Dec 2028–Aug 2029; 3.0+ GPA; NOAA-related major; U.S. citizenship (standard Hollings rule, not re-confirmed this run)",
+   "deadline": "January 31, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "NOAA official Hollings page (via search summary): application 'open through January 31, 2027, 11:59 p.m. Eastern Time'. The NOAA at-a-glance page says it is open to 'undergraduate sophomores or third year students in a five year program'. Applications opened September 1, 2026. CAVEAT: the direct application-form URL could not be fetched, so the row links the official Hollings page, which carries the Apply link. U.S. citizenship is from program knowledge and was not seen in this run's sources; confirm before merging.",
+   "evidence_urls": [
+    "https://www.noaa.gov/office-education/hollings-scholarship",
+    "https://www.noaa.gov/office-education/undergraduate-scholarships"
+   ],
+   "niche_score": 2,
+   "niche_reasons": [
+    "under-served field (ocean/atmospheric/environmental science)",
+    "explicit sophomore gate"
+   ],
+   "source_agent": "discover_research_health",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "SCHOLARSHIPS",
+   "organization": "Southern Illinois University Carbondale",
+   "program": "Joey Ermel \"Strive for your Best\" Aviation Toolkit Scholarship (2027–2028)",
+   "url": "https://siu.academicworks.com/users/sign_in",
+   "row": "| ✅ **[OPEN]** | Southern Illinois University Carbondale | Joey Ermel \"Strive for your Best\" Aviation Toolkit Scholarship — Freshman/Sophomore Aviation Technologies, 2027–2028 | $500 toward an aviation toolkit | Aviation Technologies: SIU Carbondale freshmen or sophomores (first or second undergraduate year); financial need as determined by SIU Financial Aid; initiative, passion for learning and a history of community volunteering. Location: Carbondale, IL (SIU Carbondale only) | <a href=\"https://siu.academicworks.com/users/sign_in\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | February 1, 2027 (time not published) |",
+   "eligibility": "Freshman or sophomore (first or second undergraduate year) in Aviation Technologies at SIU Carbondale; financial need; volunteering history",
+   "deadline": "February 1, 2027",
+   "verified_at": "2026-12-12T15:25:00-05:00",
+   "application_evidence": "SIU AcademicWorks opportunities index (siu.academicworks.com, page 10) as indexed by WebSearch lists 'Joey Ermel -Strive for your Best- Aviation Toolkit Scholarship | $500 | Scholarship for a freshman or sophomore (undergraduate first or second year)... | Deadline 02/01/2027'; College Board listing agrees: opens 10/1/2026, closes 2/1/2027. Older opportunity IDs 38031/35377/30051 carry 2024-2026 deadlines; the 2027-28 opportunity ID could not be resolved because WebFetch was blocked, so the row links the portal sign-in (same pattern as other AcademicWorks rows). CAVEAT: re-open siu.academicworks.com and swap in the 2027-28 opportunity deep link if possible. Existing README SIU row (Jean Rendleman, /opportunities/39276) is a different award - not a duplicate.",
+   "evidence_urls": [
+    "https://siu.academicworks.com/?commit=Go&hc_location=ufi&page=10&utf8=%E2%9C%93",
+    "https://siu.academicworks.com/opportunities/38031",
+    "https://siu.academicworks.com/donors/friends-and-family-of-joey-ermel",
+    "https://give.siu.edu/joey-ermel-strive-for-your-best-aviation-toolkit-scholarship"
+   ],
+   "niche_score": 4,
+   "niche_reasons": [
+    "not on big aggregators' top lists",
+    "under-served field (aviation technology/trades)",
+    "unusually specific gate (freshman/sophomore, one SIU major)",
+    "lives only on an institutional AcademicWorks portal"
+   ],
+   "source_agent": "discover_scholarships",
+   "status": "pending_direct_verification"
+  },
+  {
+   "section": "PROGRAMS",
+   "organization": "University at Buffalo — Startup and Innovation Collaboratory",
+   "program": "WNY Sophomore Externship Experience (SEE) — Summer 2027",
+   "url": "https://buffalo.academicworks.com/opportunities/25428",
+   "row": "| ✅ **[OPEN]** | University at Buffalo — Startup and Innovation Collaboratory | WNY Sophomore Externship Experience (SEE) — Summer 2027 (Current College Sophomores in 3rd/4th Semester; UB Students, Sophomores at Other WNY Colleges, or WNY High School Graduates Studying Elsewhere; All Majors; International Students Not Eligible; $4,000 Stipend; ~25 hrs/week, June–July 2027; Apply via UB Scholarship Portal Opportunity \"WNY Sophomore Externship Experience Student Support\") — Deadline: February 1, 2027 | Paid Externship | Western New York (in-person) | <a href=\"https://buffalo.academicworks.com/opportunities/25428\"><img src=\"https://img.shields.io/badge/Apply-blue?style=for-the-badge\" alt=\"Apply\"></a> | Dec 12, 2026 |",
+   "eligibility": "Current college sophomores in their 3rd or 4th semester when they apply (UB student page: first enrolled Fall 2024 is the current cohort). Open to UB students, sophomores at other WNY colleges, and WNY high school graduates attending college elsewhere. All majors. International students are not eligible.",
+   "deadline": "February 1, 2027",
+   "verified_at": "2026-12-12T15:30:00-05:00",
+   "application_evidence": "In WebSearch results, the official UB program page and Student Life announcement say Summer 2027 applications are open now with a Feb 1, 2027 deadline. The UB page tells students to apply in the UB Scholarship Portal (AcademicWorks) under 'WNY Sophomore Externship Experience Student Support', and the portal opportunity 25428 is indexed. Terms: $4,000 stipend, ~25 hrs/week, June 1–July 30/31, 2027. CAVEAT: the portal page was NOT loaded directly (fetch blocked). It may need a UB login, which would make it hard for non-UB students to use. Re-confirm before publishing.",
+   "evidence_urls": [
+    "https://www.buffalo.edu/entrepreneurship/programs/wny-sophomore-externship.html",
+    "https://www.buffalo.edu/entrepreneurship/programs/wny-sophomore-externship/students.html",
+    "https://buffalo.academicworks.com/opportunities/25428"
+   ],
+   "niche_score": 4,
+   "niche_reasons": [
+    "not on big aggregators",
+    "regional (Western New York)",
+    "sophomore-only gate tied to WNY residence/college",
+    "lives on an institutional AcademicWorks portal"
+   ],
+   "needs_direct_recheck": true,
+   "source_agent": "discover_tech_eng_women",
+   "status": "pending_direct_verification"
+  }
+ ],
+ "rejected": [
+  {
+   "organization": "Brock, Schechter & Polakoff",
+   "program": "2027 Student Summer Leadership Program (June 2, 2027)",
+   "url": "https://bspcpa.com/careers/students-recent-grads/",
+   "reason": "Open to freshmen, sophomores AND juniors (not a first/second-year gate)",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Yeo & Yeo",
+   "program": "2027 Summer Leadership Program",
+   "url": "https://www.yeoandyeo.com/careers/campus-recruiting",
+   "reason": "Open from freshman through grad/5th-year students",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Blue & Co.",
+   "program": "2027 Summer Leadership Program",
+   "url": "https://careersatblue.com/summer-leadership-program",
+   "reason": "Rising sophomores, juniors and seniors; no first/second-year-only gate",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Eide Bailly",
+   "program": "Summer Leadership Program 2027 (Abilene and others)",
+   "url": "https://careers.eidebailly.com/early-careers/jobs/9905?lang=en-us",
+   "reason": "Eligibility is a graduation window only (May 2027–Dec 2030), with no class-year language",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Thomas Howell Ferguson",
+   "program": "2027 Summer Leadership Program",
+   "url": "https://www.thf.cpa/careers-thomas-howell-ferguson/student-opportunities/",
+   "reason": "Requires at least sophomore standing (open to upperclassmen); application by email",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "GreerWalker",
+   "program": "Summer Leadership Program",
+   "url": "https://greerwalker.com/careers/college-student-journey/",
+   "reason": "Freshmen, sophomores and juniors",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Federal Reserve Bank of New York",
+   "program": "2027 Sophomore Career Exploration Internships",
+   "url": "https://www.newyorkfed.org/careers",
+   "reason": "Closed on September 28, 2026",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Federal Reserve Bank of San Francisco",
+   "program": "2027 SF Fed Internship Program",
+   "url": "https://www.frbsf.org/work-with-us/careers/sf-fed-internship-program/",
+   "reason": "Closed on October 15, 2026, and not first/second-year-specific",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "GCM Grosvenor",
+   "program": "Sophomore Investments Insight Day (January 5, 2027)",
+   "url": "https://www.gcmgrosvenor.com/careers",
+   "reason": "Deadline was December 11, 2026 (passed)",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "KeyBanc Capital Markets",
+   "program": "2027 Investment Banking Sophomore Series",
+   "url": "https://careereducation.rochester.edu/blog/2026/09/30/keybanc-2027-kbcm-investment-banking-sophomore-series/",
+   "reason": "Deadline was October 30, 2026 (passed)",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Akuna Capital",
+   "program": "2027 Trading Sneak Peek",
+   "url": "https://akunacapital.com/careers",
+   "reason": "Graduation window only (Dec 2027–Aug 2028) with no class-year gate, and an expression of interest only",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Associated Agencies",
+   "program": "Summer 2027 Internship — Insurance and Risk Management",
+   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4471207/Associated-Agencies/Summer-2027-Internship---Insurance-and-Risk-Management",
+   "reason": "Rising juniors/seniors",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Great American Insurance Group",
+   "program": "Risk Management & Insurance Internship Program — Summer 2027",
+   "url": "https://www.gaig.com/careers",
+   "reason": "Junior standing required",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Hyperion",
+   "program": "Summer Broking Internship Program",
+   "url": "https://hyperiongrp.wd3.myworkdayjobs.com/en-US/Hyperion_External/job/Summer-Broking-Internship-Program---Healthcare_R0020362",
+   "reason": "Graduation Dec 2027–May 2028 (juniors)",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "Nationwide",
+   "program": "Summer 2027 Personal Lines Business Insights Intern",
+   "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-One-Nationwide-Plaza/Summer-2027-Personal-Lines-Business-Insights-Intern_100197",
+   "reason": "Prefers completed sophomore OR junior year (no first/second-year gate)",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "3M",
+   "program": "2027 Undergraduate Finance Intern",
+   "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/Internship---2027-Undergraduate-Finance-Intern_R01170529",
+   "reason": "Minimum of sophomore year completed; open to upperclassmen",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "FOX Corporation",
+   "program": "Summer 2027 FOX Internship Program",
+   "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Corporation-Internship-Program---Los-Angeles--CA_R50034004",
+   "reason": "Sophomore OR ABOVE",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "BWE",
+   "program": "Summer 2027 Production Internships",
+   "url": "https://bwe.wd12.myworkdayjobs.com/en-US/BWECareers/job/Summer-2027-Internship---Production---Washington-DC_REQ2452",
+   "reason": "Current sophomores OR juniors",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "MCB Real Estate",
+   "program": "2027 Internship Program",
+   "url": "https://mcbrealestate.com/about-2027-internship/",
+   "reason": "Deadline was September 25, 2026 (passed); rising sophomores or juniors",
+   "source_agent": "discover_finance"
+  },
+  {
+   "organization": "BlackRock",
+   "program": "2027 Spring Insight Event — EMEA (and Client & Product variant)",
+   "url": "https://careers.blackrock.com/job/london/2027-spring-insight-event-emea/45831/97150826752",
+   "reason": "Deadline Friday December 4, 2026 passed; gate is graduation year 2029 only (no explicit first-year wording)",
+   "source_agent": "discover_international"
+  },
+  {
+   "organization": "Deutsche Bank / Houlihan Lokey / Wellington / Nomura / Jefferies / Bank of America",
+   "program": "UK Spring Weeks 2027",
+   "url": "https://www.intervyo.co.uk/tracker/finance-spring-week",
+   "reason": "Closed Nov 29–Dec 6, 2026 per tracker; not re-verified",
+   "source_agent": "discover_international"
+  },
+  {
+   "organization": "Stephenson Harwood",
+   "program": "Insight Days 2026/27",
+   "url": "https://www.lawcareers.net/Explore/Features/21092026-Year-1213-and-first-year-opportunities-open-days-and-insight-schemes",
+   "reason": "Closed November 6, 2026",
+   "source_agent": "discover_international"
+  },
+  {
+   "organization": "Trowers & Hamlins",
+   "program": "Insight Evenings 2026",
+   "url": "https://www.lawcareers.net/Explore/Features/21092026-Year-1213-and-first-year-opportunities-open-days-and-insight-schemes",
+   "reason": "Events Nov–Dec 2026; closed",
+   "source_agent": "discover_international"
+  },
+  {
+   "organization": "Mason Hayes & Curran",
+   "program": "Summer Internship 2027",
+   "url": "https://mason-hayes-and-curran.hirehive.com/summer-internship-programme-2027-dublin-xMFaBN",
+   "reason": "Closed October 21, 2026; not first/second-year specific",
+   "source_agent": "discover_international"
+  },
+  {
+   "organization": "Mayer Brown",
+   "program": "London Insight Days (non-first-year)",
+   "url": "https://www.mayerbrown.com/en/careers/students-and-graduates/europe",
+   "reason": "Open to all undergraduates and graduates — out of scope (first-year virtual event added separately)",
+   "source_agent": "discover_international"
+  },
+  {
+   "organization": "RPC",
+   "program": "London Summer Scheme 2027",
+   "url": "https://www.rpclegal.com/careers/early-talent/uk/uk-summer-schemes/",
+   "reason": "Not first/second-year specific",
+   "source_agent": "discover_international"
+  },
+  {
+   "organization": "MIT",
+   "program": "MIT Summer Research Program (MSRP) 2027",
+   "url": "https://oge.mit.edu/msrp/",
+   "reason": "Sophomores, juniors and non-graduating seniors with at least two years completed. Not a first-/second-year-specific gate.",
+   "source_agent": "discover_research_health"
+  },
+  {
+   "organization": "Leadership Alliance",
+   "program": "SR-EIP 2027 (main track)",
+   "url": "https://theleadershipalliance.org/summer-research-early-identification-program",
+   "reason": "Main SR-EIP has no first-/second-year gate; only the FYRE track was added.",
+   "source_agent": "discover_research_health"
+  },
+  {
+   "organization": "NYU Tandon",
+   "program": "Undergraduate Summer Research Program 2027",
+   "url": "https://engineering.nyu.edu/research/student-research/undergraduate-summer-research-program",
+   "reason": "No first-/second-year gate (only excludes incoming first-years). Opens mid-January 2027.",
+   "source_agent": "discover_research_health"
+  },
+  {
+   "organization": "Fred Hutch",
+   "program": "SURP 2027",
+   "url": "https://www.fredhutch.org/en/education-training/undergraduate-students/summer-undergraduate-research-program.html",
+   "reason": "Targets students entering their final year.",
+   "source_agent": "discover_research_health"
+  },
+  {
+   "organization": "Texas A&M Engineering",
+   "program": "Summer REU 2027",
+   "url": "https://engineering.tamu.edu/admissions-and-aid/undergraduate-summer-research-grants/index.html",
+   "reason": "No explicit first-/second-year gate found.",
+   "source_agent": "discover_research_health"
+  },
+  {
+   "organization": "Icahn School of Medicine at Mount Sinai",
+   "program": "FlexMed 2027",
+   "url": "",
+   "reason": "Duplicate: already in README.",
+   "source_agent": "discover_research_health"
+  },
+  {
+   "organization": "CERRA",
+   "program": "South Carolina Teaching Fellows (2027 incoming cohort)",
+   "url": "https://www.cerra.org/teaching-fellows-application.html",
+   "reason": "Application window Oct 1–Dec 1, 2026; deadline passed",
+   "source_agent": "discover_scholarships"
+  },
+  {
+   "organization": "South Carolina Farm Bureau Educational Foundation",
+   "program": "Scholarships 2027",
+   "url": "https://www.scholarships.com/scholarships/south-carolina-farm-bureau-foundation-scholarships",
+   "reason": "Rising sophomores, juniors and seniors - not freshman/sophomore-only",
+   "source_agent": "discover_scholarships"
+  },
+  {
+   "organization": "UCA / Memphis / Fort Lewis / Colorado State",
+   "program": "James R. Holcomb, Jan Roshong, Wynona Rose Viney music-education scholarships",
+   "url": "https://uca.academicworks.com/opportunities/5255",
+   "reason": "Sophomore-and-above (includes juniors/seniors)",
+   "source_agent": "discover_scholarships"
+  },
+  {
+   "organization": "Bowling Green State University",
+   "program": "Sonnenberg / Sternberg music-education scholarships",
+   "url": "https://bgsu.academicworks.com/opportunities/23728",
+   "reason": "Rising sophomore/junior/senior or junior/senior only",
+   "source_agent": "discover_scholarships"
+  },
+  {
+   "organization": "UW-River Falls",
+   "program": "Lily T. Wong Music Scholarship",
+   "url": "https://uwrf.academicworks.com/opportunities/20502",
+   "reason": "Incoming freshman or any continuing student - no freshman/sophomore-only gate",
+   "source_agent": "discover_scholarships"
+  },
+  {
+   "organization": "Sacramento State",
+   "program": "Margaret Alice Harris Musical Theatre / Bonnie Busick Theatre scholarships",
+   "url": "https://csus.academicworks.com/opportunities/21277",
+   "reason": "Freshman-through-senior or sophomore-through-senior; Busick listing shows 2026 deadline",
+   "source_agent": "discover_scholarships"
+  },
+  {
+   "organization": "Douglas County (IL) Farm Bureau",
+   "program": "Cashford Farm Youth Scholarship",
+   "url": "https://bigfuture.collegeboard.org/scholarships/cashford-farm-youth-scholarship",
+   "reason": "Rising sophomores and above; no 2027 deadline found",
+   "source_agent": "discover_scholarships"
+  },
+  {
+   "organization": "Optiver",
+   "program": "Career Kickstarter: Women in Tech 2027",
+   "url": "https://www.optiver.com/join-us/jobs/technology/amsterdam/career-kickstarter-women-in-tech-2027/",
+   "reason": "Graduation window Apr 2025–Feb 2028 and must start full-time by Feb 2028: no first/second-year gate.",
+   "source_agent": "discover_tech_eng_women"
+  },
+  {
+   "organization": "Barry Goldwater Foundation",
+   "program": "Summer Research Internship Program 2027",
+   "url": "https://goldwaterscholarship.gov/goldwater-summer-research-internship-program-2027/",
+   "reason": "Freshman/sophomore program, but the 2027 deadline (Nov 2, 2026) has passed. Watchlist for 2028.",
+   "source_agent": "discover_tech_eng_women"
+  },
+  {
+   "organization": "Break Through Tech (FIU)",
+   "program": "Sprinternship Spring/Summer 2027",
+   "url": "https://breakthroughtechmiami.cis.fiu.edu/breakthroughtechmia/sprinternship/",
+   "reason": "FIU page says it is for all undergraduate computing students regardless of class standing.",
+   "source_agent": "discover_tech_eng_women"
+  },
+  {
+   "organization": "American Electric Power",
+   "program": "Electrical Engineering Intern — Summer 2027",
+   "url": "https://www.aep.com/careers/position/?job=job_posting-3-32615",
+   "reason": "Posting closed Nov 13, 2026. The gate is 'completed freshman year', not a freshman/sophomore-only program.",
+   "source_agent": "discover_tech_eng_women"
+  },
+  {
+   "organization": "Citadel Securities",
+   "program": "Ignite Women's Trading Program",
+   "url": "https://www.citadelsecurities.com/careers/programs-and-events/ignite-womens-trading-program/",
+   "reason": "Invite-only; no open application.",
+   "source_agent": "discover_tech_eng_women"
+  },
+  {
+   "organization": "IMC Trading",
+   "program": "Women in Trading & Technology (Chicago / India / EU)",
+   "url": "https://www.imc.com/in/careers/students-graduates/programs/womens-talent",
+   "reason": "India edition closed Oct 20, 2026. The EU edition is for penultimate/final-year students and is not open. The Chicago 2nd-year track's 2027 posting and deadline were not found (possible lead next cycle).",
+   "source_agent": "discover_tech_eng_women"
+  },
+  {
+   "organization": "poppi",
+   "program": "College Ambassador Spring 2027",
+   "url": "https://www.drinkpoppi.com/pages/poppi-university",
+   "reason": "No first/second-year gate.",
+   "source_agent": "discover_tech_eng_women"
+  },
+  {
+   "organization": "McCownGordon / rand* construction",
+   "program": "Summer 2027 construction internships",
+   "url": "https://mccowngordon.com/interns/",
+   "reason": "Requires completed sophomore year / sophomore-or-above: not a first/second-year program.",
+   "source_agent": "discover_tech_eng_women"
+  },
+  {
+   "organization": "HNTB",
+   "program": "Regular Summer 2027 civil/transportation intern reqs",
+   "url": "https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers",
+   "reason": "Open to any enrolled student; no first/second-year gate.",
+   "source_agent": "discover_tech_eng_women"
+  },
+  {
+   "organization": "GE Aerospace",
+   "program": "L.I.F.T. Summit",
+   "url": "https://careers.geaerospace.com/global/en/lift-summit",
+   "reason": "The official posting gates on a bachelor's completion date on or after Dec 2027 and 3.0 GPA, with no first/second-year gate. The 2026 window was Feb 23–Mar 20, 2026.",
+   "source_agent": "resurrect"
+  },
+  {
+   "organization": "Neo",
+   "program": "Neo Scholars",
+   "url": "https://neo.com/scholars",
+   "reason": "Neo's own announcements target 'junior engineers'/'entrepreneurial undergrads' and show no freshman/sophomore gate.",
+   "source_agent": "resurrect"
+  }
+ ]
+}

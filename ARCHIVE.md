@@ -6,7 +6,7 @@ The 🔒 **[CLOSED]** badge records an archived listing's status at its dated re
 
 All nine category sections and their historical table contents remain preserved here. The [October 13 category expansion](audits/2026-10-13-category-expansion.md) restores the matching main-page sections and adds verified current applications; earlier archive decisions are kept as dated records.
 
-Latest full active-list audit: [October 13, 2026](audits/2026-10-13.md).
+Latest full active-list audit: [October 13, 2026](audits/2026-10-13.md). Latest weekly refresh: [December 12, 2026](audits/2026-12-12-weekly.md).
 
 > Back to active opportunities: [README](README.md)
 
@@ -494,5 +494,6 @@ Latest full active-list audit: [October 13, 2026](audits/2026-10-13.md).
 | 🔒 **[CLOSED]** | Wyoming | Hathaway Scholarship — Archived 2026-10-13 — Out of scope: general state financial aid or high-school-qualified scholarship, not specifically for current college freshmen/sophomores. | $1,180–$2,360/sem (4 tiers) | WY resident; WY HS grad; 2.5–3.5 GPA + 19–25 ACT (tiered); UW or WY CC | <a href="https://www.hathawayscholarship.org/"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> | Automatic (for eligible grads) |
 | 🔒 **[CLOSED]** | Indiana | 21st Century Scholars — Archived 2026-10-13 — Out of scope: general state financial aid or high-school-qualified scholarship, not specifically for current college freshmen/sophomores. | Up to 100% tuition at IN public | Apply in 7th–8th grade; IN resident; income-eligible; Scholar Success Program through HS | <a href="https://learnmoreindiana.org/scholars/"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> | June 30 annually (8th grade cutoff) |
 | 🔒 **[CLOSED]** | Oklahoma | Oklahoma's Promise — Archived 2026-10-13 — Out of scope: general state financial aid or high-school-qualified scholarship, not specifically for current college freshmen/sophomores. | Tuition at OK public; partial at private | Apply in 8th–12th grade; OK resident; family AGI ≤$60K–$80K (by number of dependents); HS curriculum + 2.5 GPA | <a href="https://okpromise.org/"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> | Rolling from 8th grade; final: Dec 31 of senior year (Dec 31, 2026 for Class of 2027) |
+| 🔒 **[CLOSED]** | Tennessee | Tennessee Higher Education Commission / TSAC — Tennessee Promise — Incoming Fall 2027 College Freshmen (HS Class of 2027) — Archived 2026-12-12 — deadline passed (scholarship application closed November 2, 2026, per THEC; only the FAFSA step remains) | Remaining tuition and mandatory fees after other gift aid | Initial Fall 2027 college cohort (HS Class of 2027); TN resident/citizen or eligible noncitizen; eligible associate/TCAT institution; mentoring, community service and enrollment requirements; separate FAFSA deadline | <a href="https://www.tn.gov/thecstudentportal"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> | November 2, 2026 (scholarship application); April 1, 2027 (FAFSA) |
 
 ---
