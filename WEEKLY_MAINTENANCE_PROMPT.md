@@ -139,18 +139,45 @@ their status group. `closing_soon.py` keeps relative order when it regroups.
    (use today's date in America/New_York).
 2. Record **today's date and time in America/New_York**. Every
    "deadline passed" decision uses that date unless the row states another time zone.
-3. Run the linter and the tests to confirm a clean baseline:
+3. **Network preflight (stop here if it fails).** Verification requires opening
+   provider sites directly; search snippets are not enough. Run:
+   ```bash
+   for u in https://boards-api.greenhouse.io/v1/boards/janestreet/jobs https://www.myworkdayjobs.com/ https://www.qualtrics.com/; do
+     curl -s -o /dev/null -w "%{http_code} $u\n" -m 20 -L -A "Mozilla/5.0" "$u"; done
+   ```
+   If these don't return 2xx/3xx (e.g. a proxy "host not in allowlist" refusal),
+   the environment's network is limited. Tell the maintainer to set the cloud
+   environment's **Network access** to Full (environment menu → Edit), and do only the
+   deadline-based archive pass until it is fixed. Never publish rows checked
+   only through search results.
+4. **Search budget.** WebSearch is capped at roughly 200 searches per turn, shared by
+   every parallel agent. Give each agent an explicit search cap (verification agents ≈5,
+   discovery agents ≈30–40) and have them use search only to *find* candidates, then
+   verify by fetching official pages with `curl`, ATS APIs or Playwright.
+5. Run the linter and the tests to confirm a clean baseline:
    ```bash
    python3 .github/scripts/lint_tables.py
    python3 -m pytest -q .github/scripts/tests
    ```
-4. Read `CONTRIBUTING.md`, the two most recent `audits/*.md`, `audits/watchlist.json`
+6. Read `CONTRIBUTING.md`, the two most recent `audits/*.md`, `audits/watchlist.json`
    and `audits/leads.json` (if they exist).
-5. Build an **inventory** of every README row: section, organization, title,
+7. Build an **inventory** of every README row: section, organization, title,
    URL, every date mentioned, status, Date Posted. Write it to a scratch file;
    you'll work from it all run. Count rows per section; you'll report before/after.
 
 ---
+
+## RUNNING WITH PARALLEL AGENTS (recommended)
+
+The pass parallelises well. Do the deterministic work yourself (inventory,
+date-based archive, `check_links.py`), then fan out:
+- **3 verification agents**, each with a third of the remaining rows plus their link-check result. Each returns KEEP / UPDATE (with a full corrected row) / ARCHIVE (reason code + quoted evidence) / UNVERIFIABLE.
+- **1 agent for watchlist items and leads** that are now due.
+- **4–5 discovery agents**, one per vein in Phase 4.2. Rotate the veins week to week.
+Agents write JSON files to a scratch folder and **never edit the repo**. You merge,
+de-duplicate (by URL and by organization + programme), apply the changes with one script
+and lint once. Give every agent the table schemas, the eligibility bar, the network
+facts and its search cap, in a shared brief file.
 
 ## PHASE 1 — ARCHIVE PASS (what leaves the active list)
 
@@ -172,7 +199,17 @@ likely to go stale silently.
 
 ### How to check a link properly
 
-Try in this order and stop as soon as you have a definitive answer:
+Start with the automated probe. It checks every Apply link in about a minute,
+using the ATS APIs below where it can, and costs no searches:
+```bash
+python3 .github/scripts/check_links.py --json /tmp/linkcheck.json --only CLOSED,CHECK
+```
+`CLOSED` = strong evidence (HTTP 404/410, ATS says the posting is gone or inactive, explicit
+"filled/closed/no longer accepting" text); confirm with a glance, then archive.
+`CHECK` = blocked, JS-only or redirected; open it in a browser. `LIVE` only means the page
+loads; still read it for the cycle year, deadline and open/closed wording.
+
+Then, for anything not settled, try in this order and stop as soon as you have a definitive answer:
 
 1. **ATS public APIs** (authoritative, no bot walls):
    - Greenhouse: `https://boards-api.greenhouse.io/v1/boards/{board}/jobs/{id}` (404 = removed)
