@@ -1,0 +1,120 @@
+{
+  "_note": "Updated by each weekly run (WEEKLY_MAINTENANCE_PROMPT.md Phase 4.7). null = never searched, so treat as stalest.",
+  "fields": {
+    "F1": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F2": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F3": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F4": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F5": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F6": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F7": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F8": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F9": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F10": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F11": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F12": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F13": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F14": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F15": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    },
+    "F16": {
+      "last_searched": null,
+      "rows_added_last_run": 0
+    }
+  },
+  "countries": {
+    "UK": null,
+    "IE": null,
+    "CA": null,
+    "AU": null,
+    "NZ": null,
+    "SG": null,
+    "HK": null,
+    "EU": null
+  },
+  "sources": {
+    "linkedin": null,
+    "wayup": null,
+    "ripplematch": null,
+    "handshake_public": null,
+    "built_in": null,
+    "wellfound": null,
+    "indeed_glassdoor": null,
+    "bright_network": null,
+    "gradcracker": null,
+    "targetjobs": null,
+    "rare_recruitment": null,
+    "nsf_reu": null,
+    "pathways_to_science": null,
+    "usajobs_pathways": null,
+    "idealist": null,
+    "agcareers": null,
+    "teamwork_online": null,
+    "scholarship_databases": null,
+    "academicworks": null,
+    "professional_associations": null,
+    "reddit": null,
+    "github_lists": null
+  },
+  "veins": {
+    "regional_cpa": null,
+    "insurance_consortiums": null,
+    "finance_early_insight": null,
+    "quant_first_year": null,
+    "uk_ie_law_first_year": null,
+    "university_research_cohorts": null,
+    "restricted_university_scholarships": null,
+    "health_pipelines": null,
+    "arts_music_awards": null,
+    "agriculture_land_grant": null,
+    "teaching_pipelines": null,
+    "engineering_aec": null,
+    "big_tech_first_second_year": null,
+    "identity_focused": null,
+    "state_incoming_freshman": null
+  }
+}
