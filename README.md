@@ -312,6 +312,7 @@ These resources support career preparation; they are not application listings. Y
 - [Interview-Guidance](https://sophiasun.substack.com/s/interviews)
 - [Building Projects Without Experience](https://github.com/codecrafters-io/build-your-own-x) — computing projects
 - [LeetCode Beginner Guide](https://leetcode.com/explore/) — programming practice
+- [REU programs for summer 2027](https://internium.app/reu-programs) — free list of 450 NSF-funded summer research programs by state and field, with checked deadlines where published
 - [Archived / Closed / Out-of-Scope Opportunities](ARCHIVE.md) — historical entries with dated removal reasons
 
 ---
