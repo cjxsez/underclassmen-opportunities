@@ -29,6 +29,12 @@ The list has two jobs, and this run does both:
    programmes still belong, but each week's discovery effort goes mainly to
    the long tail.
 
+**Both jobs are mandatory every single week.** A run that only archives is an
+incomplete run, however much archive work there was. Discovery (Phase 4) always
+happens, always gets its own agents and most of the search budget, and always
+covers LinkedIn, niche job boards and fields outside tech and finance. If you
+run short of time, cut verification of low-risk rows, never discovery.
+
 Accuracy beats volume. **A listing you cannot verify does not go in.** One
 wrong "OPEN" badge costs a student a wasted application; one missing niche
 listing costs them an opportunity. Both matter, and the first matters more.
@@ -151,29 +157,42 @@ their status group. `closing_soon.py` keeps relative order when it regroups.
    deadline-based archive pass until it is fixed. Never publish rows checked
    only through search results.
 4. **Search budget.** WebSearch is capped at roughly 200 searches per turn, shared by
-   every parallel agent. Give each agent an explicit search cap (verification agents ≈5,
-   discovery agents ≈30–40) and have them use search only to *find* candidates, then
-   verify by fetching official pages with `curl`, ATS APIs or Playwright.
+   every parallel agent. **Reserve at least 70% of it (≈140 searches) for discovery.**
+   The archive and re-verify passes are mostly deterministic (`check_links.py`, ATS
+   APIs, fetching the listed URL) and need few searches: verification agents ≈5 each,
+   discovery agents ≈25–30 each. Search only to *find* candidates, then verify by
+   fetching official pages with `curl`, ATS APIs or Playwright. If the budget runs
+   out mid-run, continue in a new turn: discovery is not optional.
 5. Run the linter and the tests to confirm a clean baseline:
    ```bash
    python3 .github/scripts/lint_tables.py
    python3 -m pytest -q .github/scripts/tests
    ```
-6. Read `CONTRIBUTING.md`, the two most recent `audits/*.md`, `audits/watchlist.json`
-   and `audits/leads.json` (if they exist).
+6. Read `CONTRIBUTING.md`, the two most recent `audits/*.md`, `audits/watchlist.json`,
+   `audits/leads.json` and `audits/coverage.json` (if they exist). `coverage.json`
+   tells you which fields, source types and countries are stalest; this week's
+   discovery starts there (Phase 4.0).
 7. Build an **inventory** of every README row: section, organization, title,
    URL, every date mentioned, status, Date Posted. Write it to a scratch file;
    you'll work from it all run. Count rows per section; you'll report before/after.
 
 ---
 
-## RUNNING WITH PARALLEL AGENTS (recommended)
+## RUNNING WITH PARALLEL AGENTS (discovery agents are required every week)
 
 The pass parallelises well. Do the deterministic work yourself (inventory,
 date-based archive, `check_links.py`), then fan out:
 - **3 verification agents**, each with a third of the remaining rows plus their link-check result. Each returns KEEP / UPDATE (with a full corrected row) / ARCHIVE (reason code + quoted evidence) / UNVERIFIABLE.
 - **1 agent for watchlist items and leads** that are now due.
-- **4–5 discovery agents**, one per vein in Phase 4.2. Rotate the veins week to week.
+- **5 discovery agents, launched every week without exception**, at the same time
+  as the verification agents (not after them, so discovery never gets squeezed out):
+  1. **LinkedIn & social agent:** Phase 4.5 (LinkedIn jobs, posts and company pages; Reddit, X, Instagram/TikTok bios, Discord/Slack community announcements).
+  2. **Niche boards agent:** Phase 4.6 (field-specific job boards, aggregators, scholarship databases, association career centres), sorting finds back to the official source.
+  3. **Under-served fields agent:** the 3 stalest *under-served* field families in `audits/coverage.json` (Phase 4.0), searched with the keyword bank.
+  4. **Vein agent A** and 5. **Vein agent B:** two veins from Phase 4.2, rotating so every vein is mined at least once a month.
+
+  Each discovery agent must return at least 12 screened candidates (verified, rejected
+  with a reason, or parked as a lead) and the list of queries and sources it used.
 Agents write JSON files to a scratch folder and **never edit the repo**. You merge,
 de-duplicate (by URL and by organization + programme), apply the changes with one script
 and lint once. Give every agent the table schemas, the eligibility bar, the network
@@ -301,6 +320,43 @@ Plan on spending **most of the run here**. Target this week: **at least 15
 newly verified rows, at least 60% of them niche** (definition below). If
 verification fails, fewer rows is fine. Never pad.
 
+### 4.0 Non-negotiable minimums (every run)
+
+Whatever happened in Phases 1–3, the run is not finished until discovery has:
+
+- [ ] run **at least 120 discovery searches** and opened **at least 60 candidate pages**;
+- [ ] searched **LinkedIn** (Phase 4.5) and **at least 6 niche boards or databases** (Phase 4.6);
+- [ ] covered **at least 6 field families** from the table below, **at least 3 of them under-served** (marked ★), starting with the stalest in `audits/coverage.json`, so that every family is searched at least once every 3 weeks;
+- [ ] searched **at least 2 countries outside the US** (UK, Ireland, Canada, Australia, New Zealand, Singapore, Hong Kong, EU);
+- [ ] rechecked every lead in `audits/leads.json` whose `recheck_after` has passed;
+- [ ] logged every query family, source and field covered in the audit and in `audits/coverage.json`.
+
+If you add fewer than 15 rows, the audit must show the work (searches, sources,
+rejected candidates) that explains why. "Archive-heavy week" is not a reason.
+
+**Field families (all majors, all spaces):**
+
+| # | Family | Example majors and niches |
+|---|---|---|
+| F1 | Finance, banking, investing | IB, S&T, asset management, PE/VC, Federal Reserve, credit unions |
+| F2 | Accounting, tax, insurance, risk ★(insurance) | regional CPA firms, Big 4 discovery, actuarial, state insurance consortiums |
+| F3 | Consulting, strategy, general business | boutique/regional consultancies, family-owned firms, sales leadership |
+| F4 | Software, data, AI, cybersecurity | big tech, startups, civic tech, government cyber |
+| F5 | Engineering, architecture, construction ★ | AEC firms, utilities, Space Grant, manufacturing, energy |
+| F6 | Natural sciences & research | REU-style first-year programmes, labs, observatories, national labs |
+| F7 | Health, pre-med, nursing, pharmacy, public health ★ | hospital exploration programmes, pipeline academies, dental/vet/PT |
+| F8 | Law, government, policy, public service ★ | UK/IE first-year law schemes, state legislature, city fellowships, think tanks |
+| F9 | Humanities, history, languages, religion ★ | humanities centres, archives, museums, translation, ministry |
+| F10 | Arts, music, theatre, film, design, fashion ★ | arts councils, orchestras, studios, galleries, festivals, fashion houses |
+| F11 | Journalism, media, communications, marketing ★ | newsroom fellowships, PR agencies, publishing, broadcasting |
+| F12 | Education, social work, psychology, social sciences ★ | teaching pipelines, nonprofits, research centres, youth services |
+| F13 | Agriculture, environment, earth & ocean sciences, meteorology ★ | land-grant, commodity boards, parks, NOAA/USGS-style, conservation corps |
+| F14 | Hospitality, sports, events, retail, supply chain & logistics ★ | hotel/resort groups, sports teams and leagues, retailers, 3PLs |
+| F15 | Identity & access programmes (any field) | first-gen, HBCU, women, LGBTQ+, disability, veterans, rural, tribal |
+| F16 | State, regional & incoming-freshman awards | state agencies, community foundations, university first-year cohorts |
+
+★ = under-served on other lists; give these priority when choosing families.
+
 ### 4.1 What "niche" means here
 
 Score each candidate. Two or more points = niche:
@@ -377,7 +433,8 @@ coverage widens over time; record which sectors you covered in the audit.
 - `"incoming freshmen" scholarship agriculture 2027 application`
 - `"first-year students" research fellowship humanities 2027 apply`
 
-**Second-order sources** (read for leads, then verify at the official source):
+**Second-order sources** (read for leads, then verify at the official source;
+LinkedIn and niche boards have their own playbooks in 4.5 and 4.6):
 university career-centre "underclassmen opportunities" pages, honours-college
 newsletters, departmental undergrad-advising pages, professional-association
 student pages, Reddit/LinkedIn posts by students who did a programme last year,
@@ -402,6 +459,78 @@ name **and** by URL). Promising but not yet open → `audits/leads.json` (or
   "first_seen": "2026-12-14", "recheck_after": "2027-01-15"
 }
 ```
+
+### 4.5 LinkedIn playbook (every week)
+
+LinkedIn is where many small employers, regional firms and university programmes
+announce first/second-year openings that never reach the big lists. Use it as a
+**lead source**. Rules:
+
+- **Never log in, create an account, message anyone, or get past a login wall or
+  bot check.** Use only what a search engine indexes and what public pages show
+  without signing in. If a page demands sign-in, use the search snippet to identify
+  the employer and programme, then go to the employer's own site.
+- **Trace every lead to the official application page** (the employer's careers site
+  or ATS: Workday, Greenhouse, Lever, Ashby, iCIMS, etc.) and verify it there under
+  Phase 5. Use a LinkedIn URL as the Apply link only if LinkedIn is the *only*
+  application route and the public posting page states the first/second-year gate.
+- Recruiter and employee posts are often about last year's cycle. Confirm the current
+  cycle's dates on the official page before treating anything as open.
+
+**Queries (rotate; combine with a field family, city or country):**
+- `site:linkedin.com/jobs/view "sophomore" intern 2027`
+- `site:linkedin.com/jobs/view "freshman" OR "first-year" internship 2027 -senior`
+- `site:linkedin.com/jobs/view "sophomore program" OR "sophomore leadership"`
+- `site:linkedin.com/posts "applications are open" sophomores 2027`
+- `site:linkedin.com/posts "first-year" OR "freshmen" "insight" OR "discovery program" 2027`
+- `site:linkedin.com/posts "rising sophomores" program apply`
+- `site:linkedin.com/posts "spring week" OR "first-year insight" 2027` (UK)
+- `site:linkedin.com/posts career center "underclassmen" opportunity`
+- `site:linkedin.com/company "early talent" "sophomore"`
+- `site:linkedin.com/pulse "programs for sophomores" OR "freshman internships"`
+
+**Who to look for:** university career-centre and honours-college accounts,
+early-careers / campus recruiting teams at regional firms, professional
+associations' student arms, diversity-pipeline nonprofits (SEO, MLT, Rare, Jopwell,
+ColorStack), and students posting "I just finished X programme as a sophomore",
+which reveals programmes to check for the next cycle.
+
+### 4.6 Niche boards, databases and communities (at least 6 per week)
+
+Rotate through these; each is a **lead source** only. Many require sign-in
+(Handshake, Wellfound applications, some scholarship databases): never sign in.
+Use public pages and search-engine indexes, then verify at the official source.
+
+| Space | Where to look |
+|---|---|
+| General early-career boards | WayUp, RippleMatch public pages, Handshake public employer pages, Built In (city editions), Wellfound/AngelList, Indeed / Glassdoor / ZipRecruiter (`"freshman intern"`, `"sophomore intern"`), Internships.com, Chegg Internships, College Recruiter, Symplicity-hosted public boards |
+| UK / Ireland / international | Bright Network, Gradcracker, TargetJobs, RateMyPlacement, Prospects, AllAboutLaw, LawCareers.net, The Student Room, Rare Recruitment, Pathways to Law, GradIreland, Seek & GradConnection (AU/NZ), Talent Egg (CA), JobsDB (HK/SG) |
+| Research & STEM | NSF REU site search, Pathways to Science, Science Buddies, institutional "first-year research" pages, national labs (SULI-style programmes), AAAS/ACS/APS/AGU student pages, Space Grant consortia |
+| Health | AAMC pipeline listings, AACP/AACN/ADEA pipeline pages, hospital "explorer"/"summer academy" pages, public-health schools' undergrad pipelines |
+| Law, policy & government | USAJobs Pathways (filter by student), state legislature intern pages, city/county fellowship pages, Idealist, think-tank careers pages, Chambers Student |
+| Arts, media & humanities | NYFA classifieds, Playbill jobs, Americans for the Arts, ArtSearch, Mandy, Entertainment Careers, journalism groups (NABJ, NAHJ, AAJA, SPJ, Dow Jones News Fund), museum associations (AAM, state museum associations), HigherEdJobs student roles |
+| Agriculture & environment | AgCareers.com, state Farm Bureau foundations, Conservation Job Board, Texas A&M Wildlife job board, Student Conservation Association, NOAA/USGS student pages |
+| Hospitality, sports & retail | TeamWork Online, WorkInSports, Hcareers, NCAA Market, retailer early-careers pages |
+| Scholarships | Scholarships.com, Fastweb, Bold.org, Unigo, ScholarshipOwl, CareerOneStop scholarship finder, Going Merry, university AcademicWorks / NGWebSolutions / AwardSpring portals, community-foundation portals (search `"community foundation" scholarship "incoming freshman" 2027`) |
+| Professional associations | Student pages of AICPA, NABA, ALPFA, Ascend, IIA, Gamma Iota Sigma, ASCE, ASME, NSBE, SHPE, SWE, AISES, SACNAS, oSTEM, ACM, IEEE, AMS (meteorology), AMA (marketing), PRSSA, ASLA, AIA/AIAS, NAHB |
+| Communities | Reddit (r/csMajors, r/FinancialCareers, r/Accounting, r/premed, r/prelaw, r/UniUK, r/Scholarships, r/college, field and university subreddits), X/Threads announcements, Discord and Slack servers of student organisations, GitHub internship lists (never copy rows) |
+
+For each board, search **first/second-year gate words** (keyword bank) plus a
+field term. Note which boards produced verified rows in the audit so future runs
+can favour the productive ones.
+
+### 4.7 Coverage log (`audits/coverage.json`)
+
+Update this file at the end of every run so next week starts with the stalest areas:
+```json
+{
+  "fields": {"F1": {"last_searched": "YYYY-MM-DD", "rows_added_last_run": 0}, "...": {}},
+  "countries": {"UK": "YYYY-MM-DD", "IE": null, "CA": null, "AU": null, "NZ": null, "SG": null, "HK": null, "EU": null},
+  "sources": {"linkedin": "YYYY-MM-DD", "wayup": null, "bright_network": null, "...": null},
+  "veins": {"regional_cpa": "YYYY-MM-DD", "...": null}
+}
+```
+`null` means never searched: treat it as stalest.
 
 ---
 
@@ -465,6 +594,7 @@ Create two files:
 
 **`audits/YYYY-MM-DD-weekly.md`**, with these sections:
 - **Summary:** before/after counts per section; added / archived / updated / resurrected counts; sectors and countries searched this week.
+- **Discovery log:** searches run, candidate pages opened, field families covered (F-codes), countries, LinkedIn queries used, niche boards checked, and which sources produced verified rows. This shows the Phase 4.0 minimums were met.
 - **Archived:** one row per archived listing: organization, programme, reason code, evidence (URL + what you saw).
 - **Updated:** changed deadlines, statuses, eligibility or links, with old → new values.
 - **Added:** one row per new listing: category, organization/programme (linked), eligible cohort, deadline, niche score + why, application check evidence.
@@ -488,7 +618,7 @@ Create two files:
 }
 ```
 
-Also update `audits/watchlist.json` and `audits/leads.json`.
+Also update `audits/watchlist.json`, `audits/leads.json` and `audits/coverage.json`.
 
 ---
 
@@ -505,6 +635,7 @@ Also update `audits/watchlist.json` and `audits/leads.json`.
 4. Final report to the maintainer (in chat):
    - before → after active count, per section
    - added (highlight the 5 most niche), archived (by reason), updated, resurrected
+   - discovery coverage: field families, countries, LinkedIn and niche boards searched
    - anything unverifiable, and any judgement calls the maintainer should review
    - top leads and watchlist items for next week
 
@@ -518,5 +649,7 @@ Also update `audits/watchlist.json` and `audits/leads.json`.
 - [ ] No duplicates (same URL, or same organization + programme) anywhere in README.md.
 - [ ] Every archived row has `— Archived YYYY-MM-DD — reason` and sits in the right ARCHIVE section with the right column count.
 - [ ] `lint_tables.py`: 0 errors; `closing_soon.py` ran; README count line updated.
-- [ ] Audit `.md` + `.json`, `watchlist.json` and `leads.json` written.
+- [ ] Discovery ran with its own agents and met every Phase 4.0 minimum (≥120 searches, LinkedIn, ≥6 niche boards, ≥6 field families incl. ≥3 ★, ≥2 non-US countries, due leads rechecked).
+- [ ] Every LinkedIn or aggregator find was verified on the official application page.
+- [ ] Audit `.md` + `.json`, `watchlist.json`, `leads.json` and `coverage.json` written.
 - [ ] No applications submitted, no accounts created, no providers contacted.
